@@ -28,3 +28,27 @@
     ]
 }
 ```
+
+### 1.2 League.battleBegin
+
+#### 1.2.1 接口名称
+League榜战斗开始
+
+#### 1.2.2 输入参数
+```
+{
+    "userId": 1,       --用户id
+    "enemyId": 1       --对手id
+}
+```
+
+#### 1.3.3 输出参数
+```
+{
+    "replayData": {       --对手Replay数据
+    },
+    "changeObject": {
+    }
+}
+
+```
