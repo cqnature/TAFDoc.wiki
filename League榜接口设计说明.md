@@ -74,3 +74,78 @@ League榜战后
 }
 
 ```
+### 1.4 League.getDefenseLog
+
+#### 1.4.1 接口名称
+获取League榜复仇记录
+
+#### 1.4.2 输入参数
+```
+{
+    "userId": 1,       --用户id
+}
+```
+
+#### 1.4.3 输出参数
+```
+[
+    {
+        "id" => 1,       --防守记录id
+        "time" => 3256436,       --防守时间
+        "enemyId" => 1,       --防守记录对手id
+        "victory" => true,       --防守是否胜利
+        "revenge" => false,       --是否可以复仇
+        "userName": "AAAA",       --用户名
+        "isVip": true,       --是否Vip
+        "userAvatar": 1,       --用户头像
+        "userLevel": 1111,       --用户等级
+        "isNew": true,       --是否新记录
+    }
+]
+
+```
+### 1.5 League.updateDefenseLogStatus
+
+#### 1.5.1 接口名称
+更新总榜复仇记录状态信息
+
+### 1.5.2 输入参数
+```
+{
+    "userId": 1,       --用户id
+    "logIdList": [1,2,3],       --防守记录id
+}
+```
+
+#### 1.5.3 输出参数
+```
+{
+    "changeObject": {
+    }
+}
+
+```
+### 1.6 CupRank.revenge
+
+#### 1.6.1 接口名称
+总榜复仇
+
+#### 1.6.2 输入参数
+```
+{
+    "userId": 1,       --用户id
+    "logId": 1,       --复仇记录id
+    "enemyId": 1       --对手id
+}
+```
+
+#### 1.6.3 输出参数
+```
+{
+    "replayData": {       --对手Replay数据
+    },
+    "changeObject": {
+    }
+}
+
+```
