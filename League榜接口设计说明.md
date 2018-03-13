@@ -125,7 +125,7 @@ League榜战后
 }
 
 ```
-### 1.6 CupRank.revenge
+### 1.6 League.revenge
 
 #### 1.6.1 接口名称
 总榜复仇
