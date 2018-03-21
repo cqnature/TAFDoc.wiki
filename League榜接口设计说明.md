@@ -18,7 +18,7 @@
     "endTime": 21514,       --段位榜赛季结算时间
     "settling": false,       --段位榜是否结算中
     "settleEndTime": 21514,       --段位榜结算结束时间
-    "rankInfo": [
+    "leagueInfo": [
         {
             "userId": 11,       --用户Id
             "leagueConfigId": 1,       --当前段位Id
