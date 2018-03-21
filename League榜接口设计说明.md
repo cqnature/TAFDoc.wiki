@@ -15,17 +15,31 @@
 #### 1.1.3 输出参数
 ```
 {
-    "endTime": 21514,       --总榜结算时间
+    "startTime": 21514,       --段位榜赛季开始时间
+    "endTime": 21514,       --段位榜赛季结算时间
+    "settling": false,       --段位榜是否结算中
+    "settleStartTime": 21514,       --段位榜结算开始时间
+    "settleEndTime": 21514,       --段位榜结算结束时间
     "rankInfo": [
         {
             "userId": 11,       --用户Id
+            "leagueConfigId": 1,       --当前段位Id
             "userAvatar": 0,       --用户头像
             "userName": "AAA",       --用户名
             "userLevel": 1,       --用户等级
             "isVip": true,       --是否Vip
             "winFromUserId": [1,2,3]       --战胜过的用户id
         }
-    ]
+    ],
+    "userInfo": {
+            "userId": 11,       --用户Id
+            "leagueConfigId": 1,       --当前段位Id
+            "userAvatar": 0,       --用户头像
+            "userName": "AAA",       --用户名
+            "userLevel": 1,       --用户等级
+            "isVip": true,       --是否Vip
+            "winFromUserId": [1,2,3]       --战胜过的用户id
+    }
 }
 ```
 
