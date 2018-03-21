@@ -163,3 +163,32 @@ League榜战后
 }
 
 ```
+### 1.7 
+
+#### 1.7.1 接口名称
+登录返回段位榜数据结构
+
+#### 1.7.2 输入参数
+```
+{
+    "userId": 1,       --用户id
+}
+```
+
+#### 1.7.3 输出参数
+```
+{
+    "league": [       --段位榜登录返回信息
+        {
+               "status":true,        --上赛季是否结算
+               "lastLeagueConfigId":1,       --上赛季leagueConfigId
+               "currentLeagueConfigId":1,       --当前赛季leagueConfigId
+               "startTime": 21514,       --段位榜赛季开始时间
+               "endTime": 21514,       --段位榜赛季结算时间
+               "settling": false,       --段位榜是否结算中
+               "settleStartTime": 21514,       --段位榜结算开始时间
+               "settleEndTime": 21514,       --段位榜结算结束时间
+        }
+    ]
+}
+```
