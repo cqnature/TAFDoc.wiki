@@ -1,6 +1,6 @@
 ### League榜模块
 
-### 1.1 League.getRankInfo
+### 1.1 League.getLeagueInfo
 
 #### 1.1.1 接口名称
 获取League榜信息
