@@ -28,16 +28,7 @@
             "isVip": true,       --是否Vip
             "winFromUserId": [1,2,3]       --战胜过的用户id
         }
-    ],
-    "userInfo": {
-            "userId": 11,       --用户Id
-            "leagueConfigId": 1,       --当前段位Id
-            "userAvatar": 0,       --用户头像
-            "userName": "AAA",       --用户名
-            "userLevel": 1,       --用户等级
-            "isVip": true,       --是否Vip
-            "winFromUserId": [1,2,3]       --战胜过的用户id
-    }
+    ]
 }
 ```
 
