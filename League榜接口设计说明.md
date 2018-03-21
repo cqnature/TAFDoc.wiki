@@ -79,6 +79,8 @@ League榜战后
 #### 1.3.3 输出参数
 ```
 {
+    "isInstantPromote": false,        --是否直升
+    "leagueConfigId": 1,        --段位id
     "slot": {       --发放箱子对应槽位Id信息
     },
     "changeObject": {
