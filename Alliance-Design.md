@@ -45,60 +45,60 @@
 }
 ```
 
-###1.2联盟用户数据
+### 1.2 联盟用户数据
 ```
 {
-	"allianceId": 1,    //联盟id
-	"contribution": 200 //贡献值
+    "allianceId": 1,    //联盟id
+    "contribution": 200 //贡献值
 }
 ```
 
-###1.3联盟配置
+### 1.3 联盟配置
 ```
 {
     "memberLimit": 50,     //成员个数限制
-	"createCostId": 1,     //创建联盟消耗id
-	"authority": {         //权限配置
-		"leader": 1023,
-		"co-leader": 511,
-		"mayor": 255,
-		"member": 31
-	},
-	"authorityIds": {
-		"settings": 1,
-		"email": 2,
-		"promoteLeader": 4,
-		"promoteCoLeader": 8,
-		"promoteMayor": 16,
-		"demoteCoLeader": 32,
-		"demoteMayer": 64,
-		"kickCoLeader": 128,
-		"kickMayer": 256,
-		"kickMember": 512,
-		"processApplication": 1024,
-		"viewApplication": 2048,
-		"chat": 4096
-	}
+    "createCostId": 1,     //创建联盟消耗id
+    "authority": {         //权限配置
+        "leader": 1023,
+        "co-leader": 511,
+        "mayor": 255,
+        "member": 31
+    },
+    "authorityIds": {
+        "settings": 1,
+        "email": 2,
+        "promoteLeader": 4,
+        "promoteCoLeader": 8,
+        "promoteMayor": 16,
+        "demoteCoLeader": 32,
+        "demoteMayer": 64,
+        "kickCoLeader": 128,
+        "kickMayer": 256,
+        "kickMember": 512,
+        "processApplication": 1024,
+        "viewApplication": 2048,
+        "chat": 4096
+    }
 }
 ```
 
-##接口设计
-###Alliance.getAllianceInfo
+## 接口设计
+### Alliance.getAllianceInfo
 接口名称：获取联盟信息
-####输入参数
+#### 输入参数
 ```
 {
-	"userId": 1          //用户id
+    "userId": 1          //用户id
 }
 ```
-####输出参数
+#### 输出参数
 ```
 {
-	"allianceId": 1,    //联盟id
-	"name": "xxxx",     //联盟名称
-	"desc": "xxxxx",    //联盟描述
-	"symbol": 1,        //联盟标志
-	"joinType": 0,      //0-直接加入  //1-加入需要审核 //2-不可加入
-	"joinTrophies": 1000,   //联盟加入限制
+    "allianceId": 1,    //联盟id
+    "name": "xxxx",     //联盟名称
+    "desc": "xxxxx",    //联盟描述
+    "symbol": 1,        //联盟标志
+    "joinType": 0,      //0-直接加入  //1-加入需要审核 //2-不可加入
+    "joinTrophies": 1000,   //联盟加入限制
 }
 ```
