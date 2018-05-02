@@ -43,3 +43,40 @@
     }
 }
 ```
+
+###1.2联盟用户数据
+```
+{
+	"allianceId": 1,    //联盟id
+	"contribution": 200 //贡献值
+}
+```
+
+###1.3联盟配置
+```
+{
+    "memberLimit": 50,     //成员个数限制
+	"createCostId": 1,     //创建联盟消耗id
+	"authority": {         //权限配置
+		"leader": 1023,
+		"co-leader": 511,
+		"mayor": 255,
+		"member": 31
+	},
+	"authorityIds": {
+		"settings": 1,
+		"email": 2,
+		"promoteLeader": 4,
+		"promoteCoLeader": 8,
+		"promoteMayor": 16,
+		"demoteCoLeader": 32,
+		"demoteMayer": 64,
+		"kickCoLeader": 128,
+		"kickMayer": 256,
+		"kickMember": 512,
+		"processApplication": 1024,
+		"viewApplication": 2048,
+		"chat": 4096
+	}
+}
+```
