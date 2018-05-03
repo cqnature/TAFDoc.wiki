@@ -56,15 +56,15 @@
 ### 1.3 联盟配置
 ```
 {
-    "memberLimit": 50,     //成员个数限制
-    "createCostId": 1,     //创建联盟消耗id
-    "authority": {         //权限配置
-        "leader": 1023,    //首领权限，等于拥有的各个权限值求和。
-        "coLeader": 511,   //副首领权限，等于拥有的各个权限值求和。
-        "mayor": 255,      //警长权限，等于拥有的各个权限值求和。
-        "member": 31       //成员权限，等于拥有的各个权限值求和。
+    "memberLimit": 50,     --成员个数限制
+    "createCostId": 1,     --创建联盟消耗id
+    "authority": {         --权限配置
+        "leader": 1023,    --首领权限，等于拥有的各个权限值求和。
+        "coLeader": 511,   --副首领权限，等于拥有的各个权限值求和。
+        "mayor": 255,      --警长权限，等于拥有的各个权限值求和。
+        "member": 31       --成员权限，等于拥有的各个权限值求和。
     },
-    "authorityIds": {      //权限id，用于代码中枚举定义的参考，实际配置中不会配置进去。
+    "authorityIds": {      --权限id，用于代码中枚举定义的参考，实际配置中不会配置进去。
         "settings": 1,
         "email": 2,
         "promoteLeader": 4,
@@ -88,17 +88,17 @@
 #### 输入参数
 ```
 {
-    "userId": 1          //用户id
+    "userId": 1          --用户id
 }
 ```
 #### 输出参数
 ```
 {
-    "allianceId": 1,    //联盟id
-    "name": "xxxx",     //联盟名称
-    "desc": "xxxxx",    //联盟描述
-    "symbol": 1,        //联盟标志
-    "joinType": 0,      //0-直接加入  //1-加入需要审核 //2-不可加入
-    "joinTrophies": 1000,   //联盟加入限制
+    "allianceId": 1,    --联盟id
+    "name": "xxxx",     --联盟名称
+    "desc": "xxxxx",    --联盟描述
+    "symbol": 1,        --联盟标志
+    "joinType": 0,      --0-直接加入  //1-加入需要审核 //2-不可加入
+    "joinTrophies": 1000,   --联盟加入限制
 }
 ```
