@@ -226,10 +226,6 @@
         },
         "activity": {       --活动
             "trade": {}
-        },
-        "contribution": {
-            "1": "100",     --userId 对应 贡献值
-            "2": "100"
         }
     }
 }
