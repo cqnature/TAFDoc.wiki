@@ -48,36 +48,43 @@
 ### 1.2 联盟用户数据
 ```
 {
-    "allianceId": 1,    //联盟id
-    "contribution": 200 //贡献值
+    "allianceId": 1,    --联盟id
+    "contribution": 200 --贡献值
 }
 ```
 
 ### 1.3 联盟配置
 ```
 {
-    "memberLimit": 50,     --成员个数限制
-    "createCostId": 1,     --创建联盟消耗id
-    "authority": {         --权限配置
-        "leader": 1023,    --首领权限，等于拥有的各个权限值求和。
-        "coLeader": 511,   --副首领权限，等于拥有的各个权限值求和。
-        "mayor": 255,      --警长权限，等于拥有的各个权限值求和。
-        "member": 31       --成员权限，等于拥有的各个权限值求和。
+    "initData": {
+        "allianceId": 0,      --0代表没有联盟
+        "contribution": 0
     },
-    "authorityIds": {      --权限id，用于代码中枚举定义的参考，实际配置中不会配置进去。
-        "settings": 1,
-        "email": 2,
-        "promoteLeader": 4,
-        "promoteCoLeader": 8,
-        "promoteMayor": 16,
-        "demoteCoLeader": 32,
-        "demoteMayer": 64,
-        "kickCoLeader": 128,
-        "kickMayer": 256,
-        "kickMember": 512,
-        "processApplication": 1024,
-        "viewApplication": 2048,
-        "chat": 4096
+    "config": {
+    {
+        "memberLimit": 50,     --成员个数限制
+        "createCostId": 1,     --创建联盟消耗id
+        "authority": {         --权限配置
+            "leader": 1023,    --首领权限，等于拥有的各个权限值求和。
+            "coLeader": 511,   --副首领权限，等于拥有的各个权限值求和。
+            "mayor": 255,      --警长权限，等于拥有的各个权限值求和。
+            "member": 31       --成员权限，等于拥有的各个权限值求和。
+        },
+        "authorityIds": {      --权限id，用于代码中枚举定义的参考，实际配置中不会配置进去。
+            "settings": 1,
+            "email": 2,
+            "promoteLeader": 4,
+            "promoteCoLeader": 8,
+            "promoteMayor": 16,
+            "demoteCoLeader": 32,
+            "demoteMayer": 64,
+            "kickCoLeader": 128,
+            "kickMayer": 256,
+            "kickMember": 512,
+            "processApplication": 1024,
+            "viewApplication": 2048,
+            "chat": 4096
+        }
     }
 }
 ```
