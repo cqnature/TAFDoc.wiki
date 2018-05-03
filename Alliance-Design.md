@@ -90,15 +90,19 @@
 ```
 
 ## 接口设计
-### Alliance.getAllianceInfo
-接口名称：获取联盟信息
-#### 输入参数
+### 1.1 Alliance.getAllianceInfo
+
+#### 1.1.1 接口名称
+获取联盟信息
+
+#### 1.1.2 输入参数
 ```
 {
-    "userId": 1          --用户id
+    "userId": 1       --用户id
 }
 ```
-#### 输出参数
+
+#### 1.1.3 输出参数
 ```
 {
     "allianceId": 1,    --联盟id
