@@ -145,6 +145,10 @@
     },
     "activity": {       --活动
         "trade": {}
+    },
+    "contribution": {
+        "1": "100",     --userId 对应 贡献值
+        "2": "100"
     }
 }
 ```
@@ -222,6 +226,10 @@
         },
         "activity": {       --活动
             "trade": {}
+        },
+        "contribution": {
+            "1": "100",     --userId 对应 贡献值
+            "2": "100"
         }
     }
 }
@@ -245,9 +253,6 @@
     {
         "allianceId": 1,       --联盟id
         "name": "PeakX",       --联盟名字
-        "desc": "PeakX Desc",  --联盟描述
-        "joinType": 1,         --加入类型：0-直接加入  1-加入需要审核 2-不可加入
-        "minLevel": 10,        --最低等级
         "totalContribution": 10000,         --总贡献度
         "allUserId": [1,2,3],       --全部用户id
         "symbol": {            --联盟徽章
@@ -274,6 +279,7 @@
 ```
 
 #### 1.4.3 输出参数
+如果是已经申请过并等待审批中的状态，服务器会返回个正数的错误码表示正在审批。
 ```
 {
     "changeObject": {
@@ -323,6 +329,10 @@
         },
         "activity": {       --活动
             "trade": {}
+        },
+        "contribution": {
+            "1": "100",     --userId 对应 贡献值
+            "2": "100"
         }
     }
 }
@@ -347,9 +357,6 @@
     {
         "allianceId": 1,       --联盟id
         "name": "PeakX",       --联盟名字
-        "desc": "PeakX Desc",  --联盟描述
-        "joinType": 1,         --加入类型：0-直接加入  1-加入需要审核 2-不可加入
-        "minLevel": 10,        --最低等级
         "totalContribution": 10000,         --总贡献度
         "allUserId": [1,2,3],       --全部用户id
         "symbol": {            --联盟徽章
@@ -427,7 +434,9 @@
 ```
 {
     "allianceInfo": {
-        "role": {              --角色
+        "totalContribution": 10000,         --总贡献度，踢人时返回
+        "allUserId": [1,2,3],       --全部用户id，踢人时返回
+        "role": {              --角色信息全量返回
             "leader": {        --首领
                 "userId": 1,   --用户id
                 "sendMailTime": 3562543446       --邮件恢复时间
@@ -459,7 +468,7 @@
 {
     "userId": 1,
     "targetUserId": 2,
-    "confirm": true            --是否确认
+    "confirm": 0,            --是否确认 0-拒绝，1-确认
 }
 ```
 
@@ -467,7 +476,9 @@
 ```
 {
     "allianceInfo": {
-        "allUserId":[1,2]      --用户id
+        "totalContribution": 10000,     --总贡献度
+        "allUserId":[1,2],              --用户id
+        --删除申请数据客户端自己做
     }
 }
 ```
