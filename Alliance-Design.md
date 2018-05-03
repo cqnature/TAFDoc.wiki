@@ -158,6 +158,7 @@
 #### 1.2.2 输入参数
 ```
 {
+    "userId": 1           --用户id
     "name": "PeakX",      --联盟名称
     "desc": "PeakX Desc", --联盟描述
     "symbolIconId": 1,    --联盟标志id
@@ -222,6 +223,164 @@
         },
         "activity": {       --活动
             "trade": {}
+        }
+    }
+}
+```
+
+### 1.3 Alliance.getRecommendAlliance
+
+#### 1.3.1 接口名称
+获取推荐联盟
+
+#### 1.3.2 输入参数
+```
+{
+    "userId": 1       --用户id
+}
+```
+
+#### 1.3.3 输出参数
+```
+[
+    {
+        "allianceId": 1,       --联盟id
+        "name": "PeakX",       --联盟名字
+        "desc": "PeakX Desc",  --联盟描述
+        "joinType": 1,         --加入类型：0-直接加入  1-加入需要审核 2-不可加入
+        "minLevel": 10,        --最低等级
+        "totalContribution": 10000,         --总贡献度
+        "allUserId": [1,2,3],       --全部用户id
+        "symbol": {            --联盟徽章
+            "iconId": 1,       --图标id
+            "iconBg": 1        --图标背景
+        }
+    },
+    ...
+]
+```
+
+### 1.4 Alliance.joinAlliance
+
+#### 1.4.1 接口名称
+加入联盟
+
+#### 1.4.2 输入参数
+```
+{
+    "userId": 1,              --用户id
+    "allianceId": 1,          --联盟id
+    "info": "xxxxx"           --申请描述 
+}
+```
+
+#### 1.4.3 输出参数
+```
+{
+    "changeObject": {
+        "alliance": {
+            "allianceId": 1,    --联盟id
+            "contribution": 0   --贡献值
+        }
+    },
+    "allianceInfo": {
+        "allianceId": 1,       --联盟id
+        "name": "PeakX",       --联盟名字
+        "desc": "PeakX Desc",  --联盟描述
+        "joinType": 1,         --加入类型：0-直接加入  1-加入需要审核 2-不可加入
+        "minLevel": 10,        --最低等级
+        "lastMemberLoginTime": 13135454,    --成员最后登录时间
+        "createTime": 44464646,             --联盟创建时间
+        "totalContribution": 10000,         --总贡献度
+        "allUserId": [1,2,3],       --全部用户id
+        "symbol": {            --联盟徽章
+            "iconId": 1,       --图标id
+            "iconBg": 1        --图标背景
+        },
+        "role": {              --角色
+            "leader": {        --首领
+                "userId": 1,   --用户id
+                "sendMailTime": 3562543446       --邮件恢复时间
+            },
+            "coLeader": {       --副首领
+                "2": {
+                    "userId": 2,
+                    "sendMailTime": 355435646
+                }
+            },
+            "mayor": {       --警长
+                "3": {
+                    "userId": 3,
+                    "sendMailTime": 325425646
+                }
+            }
+        },
+        "application": {       --申请信息
+            "1": {       --用户id
+                "userId": 1,
+                "info": "ok,cool!",       --申请备注
+                "applyTime": 24464864       --申请时间
+            }
+        },
+        "activity": {       --活动
+            "trade": {}
+        }
+    }
+}
+```
+
+### 1.5 Alliance.searchAlliance
+
+#### 1.5.1 接口名称
+搜索联盟
+
+#### 1.5.2 输入参数
+```
+{
+    "userId": 1,        --用户id
+    "name": "xxxx"      --搜索名称
+}
+```
+
+#### 1.5.3 输出参数
+```
+[
+    {
+        "allianceId": 1,       --联盟id
+        "name": "PeakX",       --联盟名字
+        "desc": "PeakX Desc",  --联盟描述
+        "joinType": 1,         --加入类型：0-直接加入  1-加入需要审核 2-不可加入
+        "minLevel": 10,        --最低等级
+        "totalContribution": 10000,         --总贡献度
+        "allUserId": [1,2,3],       --全部用户id
+        "symbol": {            --联盟徽章
+            "iconId": 1,       --图标id
+            "iconBg": 1        --图标背景
+        }
+    },
+    ...
+]
+```
+
+### 1.6 Alliance.quitAlliance
+
+#### 1.6.1 接口名称
+退出联盟
+
+#### 1.6.2 输入参数
+```
+{
+    "userId": 1         --用户id
+}
+```
+
+#### 1.6.3 输出参数
+```
+{
+    "changeObject": {
+        "alliance": {
+            "allianceId": 0,    --联盟id
+            "contribution": 0   --贡献值
         }
     }
 }
