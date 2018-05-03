@@ -62,7 +62,6 @@
         "contribution": 0
     },
     "config": {
-    {
         "memberLimit": 50,     --成员个数限制
         "createCostId": 1,     --创建联盟消耗id
         "authority": {         --权限配置
@@ -91,7 +90,7 @@
 ```
 
 ## 接口设计
-### 1.1 Alliance.getAllianceInfo
+### 1.1 Alliance.getInfo
 
 #### 1.1.1 接口名称
 获取联盟信息
@@ -150,7 +149,7 @@
 }
 ```
 
-### 1.2 Alliance.createAlliance
+### 1.2 Alliance.create
 
 #### 1.2.1 接口名称
 创建联盟
@@ -228,7 +227,7 @@
 }
 ```
 
-### 1.3 Alliance.getRecommendAlliance
+### 1.3 Alliance.recommend
 
 #### 1.3.1 接口名称
 获取推荐联盟
@@ -260,7 +259,7 @@
 ]
 ```
 
-### 1.4 Alliance.joinAlliance
+### 1.4 Alliance.join
 
 #### 1.4.1 接口名称
 加入联盟
@@ -329,7 +328,7 @@
 }
 ```
 
-### 1.5 Alliance.searchAlliance
+### 1.5 Alliance.search
 
 #### 1.5.1 接口名称
 搜索联盟
@@ -362,7 +361,7 @@
 ]
 ```
 
-### 1.6 Alliance.quitAlliance
+### 1.6 Alliance.quit
 
 #### 1.6.1 接口名称
 退出联盟
@@ -383,5 +382,113 @@
             "contribution": 0   --贡献值
         }
     }
+}
+```
+
+### 1.7 Alliance.modifySettings
+
+#### 1.7.1 接口名称
+修改联盟配置
+
+#### 1.7.2 输入参数
+```
+{
+    "userId": 1,          --用户id
+    "desc": "PeakX Desc", --联盟描述，可选参数
+    "symbolIconId": 1,    --联盟标志id，可选参数
+    "symbolIconBg": 2,    --联盟标志bg，可选参数
+    "joinType": 1,        --加入类型，可选参数
+    "minLevel": 10,       --加入最小等级，可选参数
+}
+```
+
+### 1.7.3 输出参数
+```
+{
+    "result": true         --是否修改成功
+}
+```
+
+### 1.8 Alliance.managerRole
+
+#### 1.8.1 接口名称
+管理成员
+
+#### 1.8.2 输入参数
+```
+{
+    "userId": 1,            --用户id
+    "targetUserId": 2,      --目标用户id
+    "action": 4             --操作，见权限列表
+}
+```
+
+#### 1.8.3 输出参数
+```
+{
+    "allianceInfo": {
+        "role": {              --角色
+            "leader": {        --首领
+                "userId": 1,   --用户id
+                "sendMailTime": 3562543446       --邮件恢复时间
+            },
+            "coLeader": {       --副首领
+                "2": {
+                    "userId": 2,
+                    "sendMailTime": 355435646
+                }
+            },
+            "mayor": {       --警长
+                "3": {
+                    "userId": 3,
+                    "sendMailTime": 325425646
+                }
+            }
+        }
+    }
+}
+```
+
+### 1.9 Alliance.confirmApplication
+
+#### 1.9.1 接口名称
+确认申请
+
+#### 1.8.2 输入参数
+```
+{
+    "userId": 1,
+    "targetUserId": 2,
+    "confirm": true            --是否确认
+}
+```
+
+#### 1.8.3 输出参数
+```
+{
+    "allianceInfo": {
+        "allUserId":[1,2]      --用户id
+    }
+}
+```
+
+### 1.10 Alliance.sendMail
+
+#### 1.10.1 接口名称
+发送邮件
+
+#### 1.10.2 输入参数
+```
+{
+    "userId": 1,            --用户id
+    "title": "xxxx",        --标题
+    "content": "xxxx"       --内容
+}
+```
+
+#### 1.10.3 输出参数
+```
+{
+    "result": true
 }
 ```
