@@ -59,12 +59,12 @@
     "memberLimit": 50,     //成员个数限制
     "createCostId": 1,     //创建联盟消耗id
     "authority": {         //权限配置
-        "leader": 1023,
-        "co-leader": 511,
-        "mayor": 255,
-        "member": 31
+        "leader": 1023,    //首领权限，等于拥有的各个权限值求和。
+        "coLeader": 511,   //副首领权限，等于拥有的各个权限值求和。
+        "mayor": 255,      //警长权限，等于拥有的各个权限值求和。
+        "member": 31       //成员权限，等于拥有的各个权限值求和。
     },
-    "authorityIds": {
+    "authorityIds": {      //权限id，用于代码中枚举定义的参考，实际配置中不会配置进去。
         "settings": 1,
         "email": 2,
         "promoteLeader": 4,
