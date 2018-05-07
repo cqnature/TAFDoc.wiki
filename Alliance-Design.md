@@ -485,6 +485,25 @@
 #### 1.10.3 输出参数
 ```
 {
-    "result": true
+    "allianceInfo": {
+        "role": {              --角色信息全量返回
+            "leader": {        --首领
+                "userId": 1,   --用户id
+                "sendMailTime": 3562543446       --邮件恢复时间
+            },
+            "coLeader": {       --副首领
+                "2": {
+                    "userId": 2,
+                    "sendMailTime": 355435646
+                }
+            },
+            "mayor": {       --警长
+                "3": {
+                    "userId": 3,
+                    "sendMailTime": 325425646
+                }
+            }
+        }
+    }
 }
 ```
