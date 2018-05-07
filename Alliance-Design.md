@@ -3,7 +3,7 @@
 ```
 {
     "allianceId": 1,       --联盟id
-    "name": "PeakX",       --联盟名字
+    "name": "PeakX",       --联盟名字，最小和最大字符数限制要和美术，策划沟通
     "desc": "PeakX Desc",  --联盟描述
     "joinType": 1,         --加入类型：0-直接加入  1-加入需要审核 2-不可加入
     "minLevel": 10,        --最低等级
@@ -11,10 +11,7 @@
     "createTime": 44464646,             --联盟创建时间
     "totalContribution": 10000,         --总贡献度
     "allUserId": [1,2,3],       --全部用户id
-    "symbol": {            --联盟徽章
-        "iconId": 1,       --图标id
-        "iconBg": 1        --图标背景
-    },
+    "symbol": 1,                --联盟徽章
     "role": {              --角色
         "leader": {        --首领
             "userId": 1,   --用户id
@@ -42,6 +39,10 @@
     },
     "activity": {       --活动
         "trade": {}
+    },
+    "contribution": {
+        "1": "100",     --userId 对应 贡献值
+        "2": "100"
     }
 }
 ```
@@ -62,6 +63,7 @@
         "contribution": 0
     },
     "config": {
+        "symbolCount": 5,     --预置图标个数
         "memberLimit": 50,     --成员个数限制
         "createCostId": 1,     --创建联盟消耗id
         "authority": {         --权限配置
@@ -114,10 +116,7 @@
     "createTime": 44464646,             --联盟创建时间
     "totalContribution": 10000,         --总贡献度
     "allUserId": [1,2,3],       --全部用户id
-    "symbol": {            --联盟徽章
-        "iconId": 1,       --图标id
-        "iconBg": 1        --图标背景
-    },
+    "symbol": 1,                --联盟徽章
     "role": {              --角色
         "leader": {        --首领
             "userId": 1,   --用户id
@@ -146,7 +145,7 @@
     "activity": {       --活动
         "trade": {}
     },
-    "contribution": {
+    "contribution": {   --返回数据可能不存在该字段
         "1": "100",     --userId 对应 贡献值
         "2": "100"
     }
@@ -164,8 +163,7 @@
     "userId": 1           --用户id
     "name": "PeakX",      --联盟名称
     "desc": "PeakX Desc", --联盟描述
-    "symbolIconId": 1,    --联盟标志id
-    "symbolIconBg": 2,    --联盟标志bg
+    "symbol": 1,          --联盟标志id
     "joinType": 1,        --加入类型
     "minLevel": 10,       --加入最小等级
 }
@@ -195,10 +193,7 @@
         "createTime": 44464646,             --联盟创建时间
         "totalContribution": 10000,         --总贡献度
         "allUserId": [1,2,3],       --全部用户id
-        "symbol": {            --联盟徽章
-            "iconId": 1,       --图标id
-            "iconBg": 1        --图标背景
-        },
+        "symbol": 1,                --联盟徽章
         "role": {              --角色
             "leader": {        --首领
                 "userId": 1,   --用户id
@@ -226,6 +221,10 @@
         },
         "activity": {       --活动
             "trade": {}
+        },
+        "contribution": {   --返回数据可能不存在该字段
+            "1": "100",     --userId 对应 贡献值
+            "2": "100"
         }
     }
 }
@@ -251,10 +250,7 @@
         "name": "PeakX",       --联盟名字
         "totalContribution": 10000,         --总贡献度
         "allUserId": [1,2,3],       --全部用户id
-        "symbol": {            --联盟徽章
-            "iconId": 1,       --图标id
-            "iconBg": 1        --图标背景
-        }
+        "symbol": 1,                --联盟徽章
     },
     ...
 ]
@@ -294,10 +290,7 @@
         "createTime": 44464646,             --联盟创建时间
         "totalContribution": 10000,         --总贡献度
         "allUserId": [1,2,3],       --全部用户id
-        "symbol": {            --联盟徽章
-            "iconId": 1,       --图标id
-            "iconBg": 1        --图标背景
-        },
+        "symbol": 1,                --联盟徽章
         "role": {              --角色
             "leader": {        --首领
                 "userId": 1,   --用户id
@@ -326,7 +319,7 @@
         "activity": {       --活动
             "trade": {}
         },
-        "contribution": {
+        "contribution": {   --返回数据可能不存在该字段
             "1": "100",     --userId 对应 贡献值
             "2": "100"
         }
@@ -355,10 +348,7 @@
         "name": "PeakX",       --联盟名字
         "totalContribution": 10000,         --总贡献度
         "allUserId": [1,2,3],       --全部用户id
-        "symbol": {            --联盟徽章
-            "iconId": 1,       --图标id
-            "iconBg": 1        --图标背景
-        }
+        "symbol": 1,                --联盟徽章
     },
     ...
 ]
@@ -398,8 +388,7 @@
 {
     "userId": 1,          --用户id
     "desc": "PeakX Desc", --联盟描述，可选参数
-    "symbolIconId": 1,    --联盟标志id，可选参数
-    "symbolIconBg": 2,    --联盟标志bg，可选参数
+    "symbol": 1,          --联盟标志id，可选参数
     "joinType": 1,        --加入类型，可选参数
     "minLevel": 10,       --加入最小等级，可选参数
 }
