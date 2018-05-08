@@ -571,6 +571,84 @@ TAF联盟系统设计
 }
 ```
 
+### 2.11 Alliance.startTrade
+
+#### 2.11.1 接口名称
+开启订单活动-装火车
+
+#### 2.11.2 输入参数
+```
+{
+    "userId": 1,            --用户id
+    "allianceId": 1         --联盟id
+}
+```
+
+#### 2.11.3 输出参数
+```
+{
+    "activity": {
+        "trade": {     --联盟订单
+            "sequence": {     --订单序列信息
+                "sequenceId": 1,
+                "sequenceIndex": 0
+            },
+            "last": {},     --上一周期联盟订单信息，与 current结构相同, current切换到last是在cooldown结束，当有玩家查看或者开启新订单的时候触发
+            "current": {     --当前周期联盟订单信息，与 current结构相同
+                "cooldown": 4525425,     --cd完成时间戳
+                "deadline": 4525425,     --订单截止时间戳
+                "order": {     --联盟订单信息
+                    "1": {     --对应联盟订单配置id
+                        "configId": 1,  --订单池id
+                        "donate": {     --捐献记录 userId 对应 贡献捐献数量
+                            "1": 100
+                        }
+                    },
+                    "2": {
+                        "configId": 2,   --订单池id
+                        "donate": {
+                            "1": 100
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+```
+
 ## 3. 推送接口设计
 
-### 3.1 AllianceMessage.
+### 3.1 AllianceMessage.join
+
+#### 3.1.1 接口名称
+推送加入消息
+
+#### 3.1.2 输出参数
+```
+{
+    "allianceData": {
+        "allUserId": [1,2,3],       --全部用户id
+    }
+}
+```
+
+### 3.2 AllianceMessage.modifySetting
+
+#### 3.1.1 接口名称
+推送修改配置消息
+
+#### 3.1.2 输出参数
+```
+{
+    "allianceData": {
+        "allianceId":1        --联盟id 
+        "desc": "PeakX Desc", --联盟描述，可选
+        "symbol": 1,          --联盟标志id，可选
+        "joinType": 1,        --加入类型，可选
+        "minLevel": 10,       --加入最小等级，可选
+    }
+}
+```
+
+### 3.3 AllianceMessage.
