@@ -48,7 +48,7 @@ TAF联盟系统设计
                 "sequenceId": 1,
                 "sequenceIndex": 0
             },
-            "last": {},     --上一周期联盟订单信息，与 current结构相同
+            "last": {},     --上一周期联盟订单信息，与 current结构相同, current切换到last是在cooldown结束，当有玩家查看或者开启新订单的时候触发
             "current": {     --当前周期联盟订单信息，与 current结构相同
                 "cooldown": 4525425,     --cd完成时间戳
                 "deadline": 4525425,     --订单截止时间戳
@@ -566,3 +566,6 @@ TAF联盟系统设计
 }
 ```
 
+## 3. 推送接口设计
+
+### 3.1 AllianceMessage.
