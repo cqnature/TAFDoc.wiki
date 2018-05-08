@@ -473,7 +473,8 @@ TAF联盟系统设计
 {
     "userId": 1,            --用户id
     "targetUserId": 2,      --目标用户id
-    "action": 4             --操作，见权限列表
+    "action": 4,           --操作，见权限列表
+    "allianceId": 1         --联盟id
 }
 ```
 
@@ -539,14 +540,15 @@ TAF联盟系统设计
 {
     "userId": 1,            --用户id
     "title": "xxxx",        --标题
-    "content": "xxxx"       --内容
+    "content": "xxxx",       --内容
+    "allianceId": 1    --联盟id
 }
 ```
 
 #### 2.10.3 输出参数
 ```
 {
-    "allianceInfo": {
+    "allianceData": {
         "role": {              --角色信息全量返回
             "leader": {        --首领
                 "userId": 1,   --用户id
