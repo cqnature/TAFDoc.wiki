@@ -254,7 +254,7 @@ TAF联盟系统设计
             "allianceId": 1    --联盟id
         }
     },
-    "allianceInfo": {
+    "allianceData": {
         "allianceId": 1,       --联盟id
         "name": "PeakX",       --联盟名字
         "desc": "PeakX Desc",  --联盟描述
@@ -332,7 +332,8 @@ TAF联盟系统设计
 {
     "userId": 1,              --用户id
     "allianceId": 1,          --联盟id
-    "info": "xxxxx"           --申请描述 
+    "info": "xxxxx",          --申请描述 
+    "allianceId":1            --联盟id  
 }
 ```
 
@@ -345,7 +346,7 @@ TAF联盟系统设计
             "allianceId": 1    --联盟id
         }
     },
-    "allianceInfo": {
+    "allianceData": {
         "allianceId": 1,       --联盟id
         "name": "PeakX",       --联盟名字
         "desc": "PeakX Desc",  --联盟描述
@@ -423,6 +424,7 @@ TAF联盟系统设计
 ```
 {
     "userId": 1         --用户id
+    "allianceId":1      --联盟id 
 }
 ```
 
@@ -450,6 +452,7 @@ TAF联盟系统设计
     "symbol": 1,          --联盟标志id，可选参数
     "joinType": 1,        --加入类型，可选参数
     "minLevel": 10,       --加入最小等级，可选参数
+    "allianceId":1        --联盟id 
 }
 ```
 
@@ -477,7 +480,7 @@ TAF联盟系统设计
 #### 2.8.3 输出参数
 ```
 {
-    "allianceInfo": {
+    "allianceData": {
         "allUserId": [1,2,3],  --全部用户id，踢人时返回
         "role": {              --角色信息全量返回
             "leader": {        --首领
@@ -512,13 +515,14 @@ TAF联盟系统设计
     "userId": 1,
     "targetUserId": 2,
     "confirm": 0,            --是否确认 0-拒绝，1-确认
+    "allianceId":1        --联盟id 
 }
 ```
 
 #### 2.9.3 输出参数
 ```
 {
-    "allianceInfo": {
+    "allianceData": {
         "allUserId": [1,2],     --用户id
         --删除申请数据客户端自己做
     }
