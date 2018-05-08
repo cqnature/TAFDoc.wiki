@@ -110,8 +110,7 @@ TAF联盟系统设计
             "kickMember": 512,
             "processApplication": 1024,
             "viewApplication": 2048,
-            "chat": 4096,
-            "startTrade" => 8192
+            "chat": 4096
         }
     }
 }
@@ -122,8 +121,7 @@ TAF联盟系统设计
 ```
 {
     "config": {
-        "trade": {
-            "deadline": 604800,    --完成订单截止时间
+        "deadline": 604800,    --完成订单截止时间
             "cooldown": 648000,    --订单冷却时间，从订单开始以后算起
             "sequence": {          --订单的序列
                 "start": 1,        --接入订单的开始序列id
@@ -164,7 +162,6 @@ TAF联盟系统设计
                     ]
                 }
             }
-        }
     }
 }
 ```
@@ -178,7 +175,7 @@ TAF联盟系统设计
 #### 2.1.2 输入参数
 ```
 {
-    "userId": 1       --用户id
+    "allianceId": 1       --联盟id
 }
 ```
 
