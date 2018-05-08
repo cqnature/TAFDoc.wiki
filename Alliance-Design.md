@@ -622,7 +622,7 @@ TAF联盟系统设计
 ### 3.1 AllianceMessage.join
 
 #### 3.1.1 接口名称
-推送加入消息
+推送成员加入消息
 
 #### 3.1.2 输出参数
 ```
@@ -633,12 +633,12 @@ TAF联盟系统设计
 }
 ```
 
-### 3.2 AllianceMessage.modifySetting
+### 3.2 AllianceMessage.modifySettings
 
-#### 3.1.1 接口名称
+#### 3.2.1 接口名称
 推送修改配置消息
 
-#### 3.1.2 输出参数
+#### 3.2.2 输出参数
 ```
 {
     "allianceData": {
@@ -651,4 +651,123 @@ TAF联盟系统设计
 }
 ```
 
-### 3.3 AllianceMessage.
+### 3.3 AllianceMessage.quit
+
+#### 3.3.1 接口名称
+推送成员退出消息
+
+#### 3.3.2 输出参数
+```
+{
+    "allianceData": {
+        "allUserId": [1,2,3],       --全部用户id
+        "role": {              --角色
+            "leader": {        --首领
+                "userId": 1,   --用户id
+                "sendMailTime": 3562543446       --邮件恢复时间
+            },
+            "coLeader": {       --副首领
+                "2": {
+                    "userId": 2,
+                    "sendMailTime": 355435646
+                }
+            },
+            "mayor": {       --警长
+                "3": {
+                    "userId": 3,
+                    "sendMailTime": 325425646
+                }
+            }
+        }
+    }
+}
+```
+
+### 3.4 AllianceMessage.managerRole
+
+#### 3.4.1 接口名称
+推送成员退出消息
+
+#### 3.4.2 输出参数
+```
+{
+    "allianceData": {
+        "role": {              --角色
+            "leader": {        --首领
+                "userId": 1,   --用户id
+                "sendMailTime": 3562543446       --邮件恢复时间
+            },
+            "coLeader": {       --副首领
+                "2": {
+                    "userId": 2,
+                    "sendMailTime": 355435646
+                }
+            },
+            "mayor": {       --警长
+                "3": {
+                    "userId": 3,
+                    "sendMailTime": 325425646
+                }
+            }
+        }
+    }
+}
+```
+
+### 3.5 AllianceMessage.application
+
+#### 3.5.1 接口名称
+推送成员请求加入消息
+
+#### 3.5.2 输出参数
+```
+{
+    "allianceData": {
+		"application": {       --申请信息
+            "1": {       --用户id
+                "userId": 1,
+                "info": "ok,cool!",       --申请备注
+                "applyTime": 24464864       --申请时间
+            }
+        }
+    }
+}
+```
+
+### 3.6 AllianceMessage.startTrade
+
+#### 3.6.1 接口名称
+推送开启订单消息
+
+#### 3.6.2 输出参数
+```
+{
+    "activity": {
+        "trade": {     --联盟订单
+            "sequence": {     --订单序列信息
+                "sequenceId": 1,
+                "sequenceIndex": 0
+            },
+            "last": {},     --上一周期联盟订单信息，与 current结构相同, current切换到last是在cooldown结束，当有玩家查看或者开启新订单的时候触发
+            "current": {     --当前周期联盟订单信息，与 current结构相同
+                "cooldown": 4525425,     --cd完成时间戳
+                "deadline": 4525425,     --订单截止时间戳
+                "order": {     --联盟订单信息
+                    "1": {     --对应联盟订单配置id
+                        "configId": 1,  --订单池id
+                        "donate": {     --捐献记录 userId 对应 贡献捐献数量
+                            "1": 100
+                        }
+                    },
+                    "2": {
+                        "configId": 2,   --订单池id
+                        "donate": {
+                            "1": 100
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+```
