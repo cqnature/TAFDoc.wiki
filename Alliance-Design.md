@@ -38,22 +38,30 @@
         }
     },
     "activity": {       --活动
-        "trade": {
+        "trade": {     --联盟订单
             "sequence": {     --订单序列信息
                 "sequenceId": 1,
                 "sequenceIndex": 0
             },
-            "info": [
-                {
-                    "cooldown": 4525425,     --cd完成时间戳
-                    "deadline": 4525425,     --订单截止时间戳
-                    "configId": 1,     --对应联盟订单配置id
-                    "finish": true,     --是否已经完成
-                    "donate": {     --捐献记录 userId 对应 贡献捐献数量
-                        "1": "100"
+            "last": {},     --上一周期联盟订单信息，与 current结构相同
+            "current": {     --当前周期联盟订单信息，与 current结构相同
+                "cooldown": 4525425,     --cd完成时间戳
+                "deadline": 4525425,     --订单截止时间戳
+                "order": {     --联盟订单信息
+                    "1": {     --对应联盟订单配置id
+                        "configId": 1,
+                        "donate": {     --捐献记录 userId 对应 贡献捐献数量
+                            "1": 100
+                        }
+                    },
+                    "2": {
+                        "configId": 2,
+                        "donate": {
+                            "1": 100
+                        }
                     }
                 }
-            ]
+            }
         }
     },
     "contribution": {
