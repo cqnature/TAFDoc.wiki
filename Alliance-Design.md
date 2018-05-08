@@ -1,3 +1,9 @@
+TAF联盟系统设计
+===
+@(仕事中)[马克飞象, 设计, 联盟]
+
+[TOC]
+
 ## 数据结构设计
 ### 1.1 联盟数据库设计
 ```
@@ -9,7 +15,6 @@
     "minLevel": 10,        --最低等级
     "lastMemberLoginTime": 13135454,    --成员最后登录时间
     "createTime": 44464646,             --联盟创建时间
-    "totalContribution": 10000,         --总贡献度
     "allUserId": [1,2,3],       --全部用户id
     "symbol": 1,                --联盟徽章
     "role": {              --角色
@@ -49,13 +54,13 @@
                 "deadline": 4525425,     --订单截止时间戳
                 "order": {     --联盟订单信息
                     "1": {     --对应联盟订单配置id
-                        "configId": 1,
+                        "configId": 1,  --订单池id
                         "donate": {     --捐献记录 userId 对应 贡献捐献数量
                             "1": 100
                         }
                     },
                     "2": {
-                        "configId": 2,
+                        "configId": 2,   --订单池id
                         "donate": {
                             "1": 100
                         }
@@ -64,10 +69,6 @@
             }
         }
     },
-    "contribution": {
-        "1": "100",     --userId 对应 贡献值
-        "2": "100"
-    },
     "effective":1    --联盟是否有效  1：有效，0：无效
 }
 ```
@@ -75,8 +76,7 @@
 ### 1.2 联盟用户数据
 ```
 {
-    "allianceId": 1,    --联盟id
-    "contribution": 200 --贡献值
+    "allianceId": 1    --联盟id
 }
 ```
 
@@ -84,10 +84,10 @@
 ```
 {
     "initData": {
-        "allianceId": 0,      --0代表没有联盟
-        "contribution": 0
+        "allianceId": 0      --0代表没有联盟
     },
     "config": {
+        "emailInterval": 86400, --邮件发送间隔
         "symbolCount": 5,     --预置图标个数
         "memberLimit": 50,     --成员个数限制
         "createCostId": 1,     --创建联盟消耗id
@@ -139,7 +139,6 @@
     "minLevel": 10,        --最低等级
     "lastMemberLoginTime": 13135454,    --成员最后登录时间
     "createTime": 44464646,             --联盟创建时间
-    "totalContribution": 10000,         --总贡献度
     "allUserId": [1,2,3],       --全部用户id
     "symbol": 1,                --联盟徽章
     "role": {              --角色
@@ -168,13 +167,9 @@
         }
     },
     "activity": {       --活动
-        "trade": {}
+        "trade": {}     --明细见数据结构设计
     },
-    "contribution": {   --返回数据可能不存在该字段
-        "1": "100",     --userId 对应 贡献值
-        "2": "100"
-    },
-    "effective":1    --联盟是否有效  1：有效，0：无效
+    "effective": 1    --联盟是否有效  1：有效，0：无效
 }
 ```
 
@@ -205,8 +200,7 @@
             }
         },
         "alliance": {
-            "allianceId": 1,    --联盟id
-            "contribution": 0   --贡献值
+            "allianceId": 1    --联盟id
         }
     },
     "allianceInfo": {
@@ -217,7 +211,6 @@
         "minLevel": 10,        --最低等级
         "lastMemberLoginTime": 13135454,    --成员最后登录时间
         "createTime": 44464646,             --联盟创建时间
-        "totalContribution": 10000,         --总贡献度
         "allUserId": [1,2,3],       --全部用户id
         "symbol": 1,                --联盟徽章
         "role": {              --角色
@@ -246,13 +239,9 @@
             }
         },
         "activity": {       --活动
-            "trade": {}
+            "trade": {}     --明细见数据结构设计
         },
-        "contribution": {   --返回数据可能不存在该字段
-            "1": "100",     --userId 对应 贡献值
-            "2": "100"
-        },
-        "effective":1    --联盟是否有效  1：有效，0：无效
+        "effective": 1    --联盟是否有效  1：有效，0：无效
     }
 }
 ```
@@ -275,9 +264,8 @@
     {
         "allianceId": 1,       --联盟id
         "name": "PeakX",       --联盟名字
-        "totalContribution": 10000,         --总贡献度
-        "allUserId": [1,2,3],       --全部用户id
-        "symbol": 1,                --联盟徽章
+        "memberCount": 38,     --全部用户id
+        "symbol": 1,           --联盟徽章
     },
     ...
 ]
@@ -303,8 +291,7 @@
 {
     "changeObject": {
         "alliance": {
-            "allianceId": 1,    --联盟id
-            "contribution": 0   --贡献值
+            "allianceId": 1    --联盟id
         }
     },
     "allianceInfo": {
@@ -315,7 +302,6 @@
         "minLevel": 10,        --最低等级
         "lastMemberLoginTime": 13135454,    --成员最后登录时间
         "createTime": 44464646,             --联盟创建时间
-        "totalContribution": 10000,         --总贡献度
         "allUserId": [1,2,3],       --全部用户id
         "symbol": 1,                --联盟徽章
         "role": {              --角色
@@ -344,13 +330,9 @@
             }
         },
         "activity": {       --活动
-            "trade": {}
+            "trade": {}     --明细见数据结构设计
         },
-        "contribution": {   --返回数据可能不存在该字段
-            "1": "100",     --userId 对应 贡献值
-            "2": "100"
-        },
-        "effective":1    --联盟是否有效  1：有效，0：无效
+        "effective": 1    --联盟是否有效  1：有效，0：无效
     }
 }
 ```
@@ -374,9 +356,8 @@
     {
         "allianceId": 1,       --联盟id
         "name": "PeakX",       --联盟名字
-        "totalContribution": 10000,         --总贡献度
-        "allUserId": [1,2,3],       --全部用户id
-        "symbol": 1,                --联盟徽章
+        "memberCount": 38,     --全部用户id
+        "symbol": 1,           --联盟徽章
     },
     ...
 ]
@@ -399,8 +380,7 @@
 {
     "changeObject": {
         "alliance": {
-            "allianceId": 0,    --联盟id
-            "contribution": 0   --贡献值
+            "allianceId": 0    --联盟id
         }
     }
 }
@@ -425,7 +405,7 @@
 #### 1.7.3 输出参数
 ```
 {
-    "result": true         --是否修改成功
+    "result": true         --是否修改成功, 客户端自行修改数据
 }
 ```
 
@@ -447,8 +427,7 @@
 ```
 {
     "allianceInfo": {
-        "totalContribution": 10000,         --总贡献度，踢人时返回
-        "allUserId": [1,2,3],       --全部用户id，踢人时返回
+        "allUserId": [1,2,3],  --全部用户id，踢人时返回
         "role": {              --角色信息全量返回
             "leader": {        --首领
                 "userId": 1,   --用户id
@@ -489,8 +468,7 @@
 ```
 {
     "allianceInfo": {
-        "totalContribution": 10000,     --总贡献度
-        "allUserId":[1,2],              --用户id
+        "allUserId": [1,2],     --用户id
         --删除申请数据客户端自己做
     }
 }
