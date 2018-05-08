@@ -110,7 +110,8 @@ TAF联盟系统设计
             "kickMember": 512,
             "processApplication": 1024,
             "viewApplication": 2048,
-            "chat": 4096
+            "chat": 4096,
+            "startTrade": 8192
         }
     }
 }
@@ -122,46 +123,46 @@ TAF联盟系统设计
 {
     "config": {
         "deadline": 604800,    --完成订单截止时间
-            "cooldown": 648000,    --订单冷却时间，从订单开始以后算起
-            "sequence": {          --订单的序列
-                "start": 1,        --接入订单的开始序列id
-                "end": 1,          --接入订单的结束序列id
-                "loopStart": 2,    --循环订单的开始序列id
-                "loopEnd": 2,      --循环订单的结束序列id
-                "list": {          --订单序列列表
-                    "1": [         --订单序列id
-                        [
-                            101,   --订单id
-                            102    --订单id
-                        ]
-                    ],
-                    "2": [
-                        [
-                            101,
-                            102
-                        ]
+        "cooldown": 648000,    --订单冷却时间，从订单开始以后算起
+        "sequence": {          --订单的序列
+            "start": 1,        --接入订单的开始序列id
+            "end": 1,          --接入订单的结束序列id
+            "loopStart": 2,    --循环订单的开始序列id
+            "loopEnd": 2,      --循环订单的结束序列id
+            "list": {          --订单序列列表
+                "1": [         --订单序列id
+                    [
+                        101,   --订单id
+                        102    --订单id
                     ]
-                }
-            },
-            "pools": {
-                "101": {          --订单id
-                    "id": 101,       --订单id
-                    "baseRewardId": 2001,   --参与奖励
-                    "ranks": [              --排名奖励
-                        {
-                            "minRank": 1,     --排名范围最小值
-                            "maxRank": 1,     --排名范围最大值
-                            "rewardId": 1     --奖励id
-                        }
-                    ],
-                    "list": [                 --订单要求内容
-                        {
-                            "key": "ore1",
-                            "count": 2
-                        }
+                ],
+                "2": [
+                    [
+                        101,
+                        102
                     ]
-                }
+                ]
             }
+        }
+    },
+    "pools": {
+        "101": {          --订单id
+            "id": 101,       --订单id
+            "baseRewardId": 2001,   --参与奖励
+            "ranks": [              --排名奖励
+                {
+                    "minRank": 1,     --排名范围最小值
+                    "maxRank": 1,     --排名范围最大值
+                    "rewardId": 1     --奖励id
+                }
+            ],
+            "list": [                 --订单要求内容
+                {
+                    "key": "ore1",
+                    "count": 2
+                }
+            ]
+        }
     }
 }
 ```
