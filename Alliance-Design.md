@@ -110,7 +110,8 @@ TAF联盟系统设计
             "kickMember": 512,
             "processApplication": 1024,
             "viewApplication": 2048,
-            "chat": 4096
+            "chat": 4096,
+            "startTrade" => 8192
         }
     }
 }
