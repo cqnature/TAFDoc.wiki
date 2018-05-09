@@ -629,7 +629,7 @@ TAF联盟系统设计
 {
 	"userId": 1,     --用户id
 	"allianceId": 1, --联盟id
-	"tradeId": 1,    --订单id
+	"tradeConfigId": 1,    --订单id
 	"donateCount": 10      --donate个数
 }
 ```
@@ -637,7 +637,7 @@ TAF联盟系统设计
 #### 2.12.3 输出参数
 ```
 {
-	"changeObject": {     --矿石合成物变化的changeObject
+    "changeObject": {     --矿石合成物变化的changeObject
     },
     "donateCount": 5      --实际贡献个数，可能少于入参中的个数
 }
@@ -653,7 +653,7 @@ TAF联盟系统设计
 {
 	"userId": 1,           --用户id
 	"allianceId": 2.       --联盟id
-	"tradeId": 3           --订单id
+	"tradeConfigId": 3           --订单id
 }
 ```
 
@@ -772,7 +772,7 @@ TAF联盟系统设计
 ```
 {
     "allianceData": {
-		"application": {       --申请信息
+        "application": {       --申请信息
             "1": {       --用户id
                 "userId": 1,
                 "info": "ok,cool!",       --申请备注
