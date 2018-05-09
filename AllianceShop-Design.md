@@ -12,7 +12,7 @@ TAF联盟商店系统设计
     "main": {
         "1": {             --商品id
             "id": 1,       --商品id
-            "current": 1,  --当前购买个数
+            "currentCount": 1,  --当前购买个数
             "refreshTime": 15000023234   --刷新库存时间
         },
         ...
@@ -27,7 +27,7 @@ TAF联盟商店系统设计
         "main": {
             "1": {             --商品id
                 "id": 1,       --商品id
-                "current": 1,  --当前购买个数
+                "currentCount": 1,  --当前购买个数
                 "refreshTime": 15000023234   --刷新库存时间
             },
             ...
@@ -83,7 +83,7 @@ TAF联盟商店系统设计
     "changeObject": {
         "allianceShop": {
             "1" : {
-                "current": 3,
+                "currentCount": 3,
                 "refreshTime": 1500003234
             }
         }
