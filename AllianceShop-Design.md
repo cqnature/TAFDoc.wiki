@@ -22,11 +22,11 @@ TAF联盟商店系统设计
 ### 1.2 联盟商店redis数据
 ```
 {
-	"redisData": {
-		"allianceShop": {
-			"refreshTime": 1500032452     --刷新时间
-		}
-	}
+    "redisData": {
+        "allianceShop": {
+            "refreshTime": 1500032452     --刷新时间
+        }
+    }
 }
 ```
 
@@ -38,12 +38,12 @@ TAF联盟商店系统设计
     },
     "config": {
         "products": {
-			"1": {
-	            "id": 1,      --商品id
-	            "limit": 2,   --库存上限
-	        },
-	        ...
-		},
+            "1": {
+                "id": 1,      --商品id
+                "limit": 2,   --库存上限
+            },
+            ...
+        },
         "refreshTime": 600   --刷新间隔
     }
 }
