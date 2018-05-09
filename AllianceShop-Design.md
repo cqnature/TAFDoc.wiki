@@ -24,7 +24,14 @@ TAF联盟商店系统设计
 ```
 {
     "initData": {
-        "main": {}
+        "main": {
+            "1": {             --商品id
+                "id": 1,       --商品id
+                "current": 1,  --当前购买个数
+                "refreshTime": 15000023234   --刷新库存时间
+            },
+            ...
+        }
     },
     "config": {
         "1": {
@@ -47,9 +54,11 @@ TAF联盟商店系统设计
             "type": "allianceShop",      --增加联盟商店类型
             "order": 1,
             "visible": true,
-            "rewardId": 8001,
+            "costId": 7010,
+            "rewardId": 7010,
             "title": "xxxx title",
-            "desc": "xxxx desc"       
+            "desc": "xxxx desc",
+            "url": "ui://CommonUI/TicketIcon" 
         },
     }
 }
