@@ -57,13 +57,15 @@ TAF联盟系统设计
                         "configId": 1,  --订单池id
                         "donate": {     --捐献记录 userId 对应 贡献捐献数量
                             "1": 100
-                        }
+                        },
+                        "claim": [1, 2] --已领取奖励用户id
                     },
                     "2": {
                         "configId": 2,   --订单池id
                         "donate": {
                             "1": 100
-                        }
+                        },
+                        "claim": [1, 2] --已领取奖励用户id
                     }
                 }
             }
@@ -617,6 +619,53 @@ TAF联盟系统设计
 }
 ```
 
+### 2.12 Alliance.donateTrade
+
+#### 2.12.1 接口名称
+给订单贡献进度
+
+#### 2.12.2 输入参数
+```
+{
+	"userId": 1,     --用户id
+	"allianceId": 1, --联盟id
+	"tradeId": 1,    --订单id
+	"donateCount": 10      --donate个数
+}
+```
+
+#### 2.12.3 输出参数
+```
+{
+	"changeObject": {     --矿石合成物变化的changeObject
+    },
+    "donateCount": 5      --实际贡献个数，可能少于入参中的个数
+}
+```
+
+### 2.13 Alliance.claimTradeReward
+
+#### 2.13.1 接口名称
+领取订单奖励
+
+#### 2.13.2 输入参数
+```
+{
+	"userId": 1,           --用户id
+	"allianceId": 2.       --联盟id
+	"tradeId": 3           --订单id
+}
+```
+
+#### 2.13.3 输出参数
+```
+{
+	"changeObject": {       --奖励物品变化
+    },
+    "claim": [1, 2]         --已领取奖励用户id
+}
+```
+
 ## 3. 推送接口设计
 
 ### 3.1 AllianceMessage.join
@@ -757,13 +806,15 @@ TAF联盟系统设计
                         "configId": 1,  --订单池id
                         "donate": {     --捐献记录 userId 对应 贡献捐献数量
                             "1": 100
-                        }
+                        },
+                        "claim": [1, 2] --已领取奖励用户id
                     },
                     "2": {
                         "configId": 2,   --订单池id
                         "donate": {
                             "1": 100
-                        }
+                        },
+                        "claim": [1, 2] --已领取奖励用户id
                     }
                 }
             }
