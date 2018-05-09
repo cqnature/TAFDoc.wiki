@@ -24,13 +24,7 @@ TAF联盟商店系统设计
 ```
 {
     "initData": {
-        "main": {
-            "1": {             --商品id
-                "id": 1,       --商品id
-                "currentCount": 1,  --当前购买个数
-                "refreshTime": 15000023234   --刷新库存时间
-            },
-            ...
+        "main": []
         }
     },
     "config": {
