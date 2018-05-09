@@ -465,7 +465,7 @@ TAF联盟系统设计
 }
 ```
 
-### 2.8 Alliance.managerRole
+### 2.8 Alliance.changeRole
 
 #### 2.8.1 接口名称
 管理成员
@@ -475,7 +475,7 @@ TAF联盟系统设计
 {
     "userId": 1,            --用户id
     "targetUserId": 2,      --目标用户id
-    "action": 4,           --操作，见权限列表
+    "role": "leader",       --变更后的角色 leader/coLeader/mayor/member
     "allianceId": 1         --联盟id
 }
 ```
@@ -627,10 +627,10 @@ TAF联盟系统设计
 #### 2.12.2 输入参数
 ```
 {
-	"userId": 1,     --用户id
-	"allianceId": 1, --联盟id
-	"tradeConfigId": 1,    --订单id
-	"donateCount": 10      --donate个数
+    "userId": 1,     --用户id
+    "allianceId": 1, --联盟id
+    "tradeConfigId": 1,    --订单id
+    "donateCount": 10      --donate个数
 }
 ```
 
@@ -651,16 +651,16 @@ TAF联盟系统设计
 #### 2.13.2 输入参数
 ```
 {
-	"userId": 1,           --用户id
-	"allianceId": 2.       --联盟id
-	"tradeConfigId": 3           --订单id
+    "userId": 1,           --用户id
+    "allianceId": 2.       --联盟id
+    "tradeConfigId": 3           --订单id
 }
 ```
 
 #### 2.13.3 输出参数
 ```
 {
-	"changeObject": {       --奖励物品变化
+    "changeObject": {       --奖励物品变化
     },
     "claim": [1, 2]         --已领取奖励用户id
 }
