@@ -13,10 +13,20 @@ TAF联盟商店系统设计
         "1": {             --商品id
             "id": 1,       --商品id
             "currentCount": 1,  --当前购买个数
-            "refreshTime": 15000023234   --刷新库存时间
         },
         ...
     }
+}
+```
+
+### 1.2 联盟商店redis数据
+```
+{
+	"redisData": {
+		"allianceShop": {
+			"refreshTime": 1500032452     --刷新时间
+		}
+	}
 }
 ```
 
@@ -24,16 +34,17 @@ TAF联盟商店系统设计
 ```
 {
     "initData": {
-        "main": []
-        }
+        "main": {}        --增量变更
     },
     "config": {
-        "1": {
-            "id": 1,      --商品id
-            "limit": 2,   --库存上限
-            "refreshTime": 600   --刷新间隔
-        },
-        ...
+        "products": {
+			"1": {
+	            "id": 1,      --商品id
+	            "limit": 2,   --库存上限
+	        },
+	        ...
+		},
+        "refreshTime": 600   --刷新间隔
     }
 }
 ```
@@ -78,7 +89,6 @@ TAF联盟商店系统设计
         "allianceShop": {
             "1" : {
                 "currentCount": 3,
-                "refreshTime": 1500003234
             }
         }
     }
