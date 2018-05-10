@@ -666,6 +666,28 @@ TAF联盟系统设计
 }
 ```
 
+### 2.14 Alliance.kikcMember
+
+#### 2.14.1 接口名称
+踢人
+
+#### 2.14.2 输入参数
+```
+{
+    "userId": 1,            --用户id
+    "kikcUserId": 2,        --被踢用户id
+    "allianceId": 1    --联盟id
+}
+```
+#### 2.14.3 输出参数
+```
+{
+    "allianceData": {
+        "allUserId": [1,2], --联盟成员
+    }
+}
+```
+
 ## 3. 推送接口设计
 
 ### 3.1 AllianceMessage.join
@@ -854,29 +876,6 @@ TAF联盟系统设计
                 }
             }
         }
-    }
-}
-```
-
-
-### 3.8 AllianceMessage.donateTrade
-
-#### 3.8.1 接口名称
-踢人
-
-#### 2.10.2 输入参数
-```
-{
-    "userId": 1,            --用户id
-    "kikcUserId": 2,        --被踢用户id
-    "allianceId": 1    --联盟id
-}
-```
-#### 3.8.2 输出参数
-```
-{
-    "allianceData": {
-        "allUserId": [1,2], --联盟成员
     }
 }
 ```
