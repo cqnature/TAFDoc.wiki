@@ -666,7 +666,7 @@ TAF联盟系统设计
 }
 ```
 
-### 2.14 Alliance.kikcMember
+### 2.14 Alliance.kickMember
 
 #### 2.14.1 接口名称
 踢人
@@ -675,7 +675,7 @@ TAF联盟系统设计
 ```
 {
     "userId": 1,            --用户id
-    "kikcUserId": 2,        --被踢用户id
+    "kickUserId": 2,        --被踢用户id
     "allianceId": 1    --联盟id
 }
 ```
