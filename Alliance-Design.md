@@ -879,3 +879,17 @@ TAF联盟系统设计
     }
 }
 ```
+
+### 3.8 AllianceMessage.kickMember
+
+#### 3.8.1 接口名称
+推送成员加入消息
+
+#### 3.8.2 输出参数
+```
+{
+    "allianceData": {
+        "allUserId": [1,2,3],       --全部用户id
+    }
+}
+```
