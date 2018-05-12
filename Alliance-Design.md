@@ -917,7 +917,8 @@ TAF联盟系统设计
                 "sendMailTime": 325425646
             }
       }
-   }
+    },
+    "kickUserId":2  --被踢的用户id
   }
 }
 ```
