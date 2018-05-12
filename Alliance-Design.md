@@ -899,8 +899,8 @@ TAF联盟系统设计
 #### 3.8.2 输出参数
 ```
 {
-        "allUserId": [1,2,3],       --全部用户id
-        "role": {              --角色
+   "allUserId": [1,2,3],       --全部用户id
+    "role": {              --角色
         "leader": {        --首领
             "userId": 1,   --用户id
             "sendMailTime": 3562543446       --邮件恢复时间
@@ -916,8 +916,8 @@ TAF联盟系统设计
                 "userId": 3,
                 "sendMailTime": 325425646
             }
-        }
       }
+   }
 }
 ```
 
