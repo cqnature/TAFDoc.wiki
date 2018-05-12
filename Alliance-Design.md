@@ -908,6 +908,24 @@ TAF联盟系统设计
 {
     "allianceData": {
         "allUserId": [1,2,3],       --全部用户id
+        "role": {              --角色
+        "leader": {        --首领
+            "userId": 1,   --用户id
+            "sendMailTime": 3562543446       --邮件恢复时间
+        },
+        "coLeader": {       --副首领
+            "2": {
+                "userId": 2,
+                "sendMailTime": 355435646
+            }
+        },
+        "mayor": {       --警长
+            "3": {
+                "userId": 3,
+                "sendMailTime": 325425646
+            }
+        }
+      }
     }
 }
 ```
