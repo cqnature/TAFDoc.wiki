@@ -716,9 +716,10 @@ TAF联盟系统设计
 #### 3.1.2 输出参数
 ```
 {
-  1,
-  2,
-  3,       --全部用户id
+  "allianceData":{
+     "allUserId":[1,2,3], --全部用户id
+     "userId":1          --加入的用户id
+   }    
 }
 ```
 
@@ -746,6 +747,7 @@ TAF联盟系统设计
 #### 3.3.2 输出参数
 ```
 {
+  "allianceData":{
         "allUserId": [1,2,3],       --全部用户id
         "role": {              --角色
             "leader": {        --首领
@@ -764,7 +766,9 @@ TAF联盟系统设计
                     "sendMailTime": 325425646
                 }
             }
-        }
+        },
+      "userId":1,  --退出的用户id
+  }
 }
 ```
 
@@ -776,6 +780,8 @@ TAF联盟系统设计
 #### 3.4.2 输出参数
 ```
 {
+  "allianceData":{
+     "role":{
             "leader": {        --首领
                 "userId": 1,   --用户id
                 "sendMailTime": 3562543446       --邮件恢复时间
@@ -792,6 +798,9 @@ TAF联盟系统设计
                     "sendMailTime": 325425646
                 }
             }
+       },
+    "userId":1,   --被更改角色的用户id
+  }
 }
 ```
 
@@ -889,8 +898,9 @@ TAF联盟系统设计
 #### 3.8.2 输出参数
 ```
 {
-   "allUserId": [1,2,3],       --全部用户id
-    "role": {              --角色
+  "allianceData":{
+    "allUserId": [1,2,3],       --全部用户id
+     "role": {              --角色
         "leader": {        --首领
             "userId": 1,   --用户id
             "sendMailTime": 3562543446       --邮件恢复时间
@@ -908,6 +918,7 @@ TAF联盟系统设计
             }
       }
    }
+  }
 }
 ```
 
