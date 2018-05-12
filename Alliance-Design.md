@@ -921,20 +921,20 @@ TAF联盟系统设计
 ```
 {
     "userAllianceData": {
-        "allianceId": 1,       --全部用户id
+        "allianceId": 1,       --联盟id
         "contribution":0
     },
     "alliance":{
-     "allianceId": 1,       --联盟id
-    "name": "PeakX",       --联盟名字，最小和最大字符数限制要和美术，策划沟通
-    "desc": "PeakX Desc",  --联盟描述
-    "joinType": 1,         --加入类型：0-直接加入  1-加入需要审核 2-不可加入
-    "minLevel": 10,        --最低等级
-    "lastMemberLoginTime": 13135454,    --成员最后登录时间
-    "createTime": 44464646,             --联盟创建时间
-    "allUserId": [1,2,3],       --全部用户id
-    "symbol": 1,                --联盟徽章
-    "role": {              --角色
+      "allianceId": 1,       --联盟id
+      "name": "PeakX",       --联盟名字，最小和最大字符数限制要和美术，策划沟通
+      "desc": "PeakX Desc",  --联盟描述
+      "joinType": 1,         --加入类型：0-直接加入  1-加入需要审核 2-不可加入
+      "minLevel": 10,        --最低等级
+      "lastMemberLoginTime": 13135454,    --成员最后登录时间
+      "createTime": 44464646,             --联盟创建时间
+      "allUserId": [1,2,3],       --全部用户id
+      "symbol": 1,                --联盟徽章
+      "role": {              --角色
         "leader": {        --首领
             "userId": 1,   --用户id
             "sendMailTime": 3562543446       --邮件恢复时间
@@ -951,15 +951,15 @@ TAF联盟系统设计
                 "sendMailTime": 325425646
             }
         }
-    },
-    "application": {       --申请信息
+      },
+      "application": {       --申请信息
         "1": {       --用户id
             "userId": 1,
             "info": "ok,cool!",       --申请备注
             "applyTime": 24464864       --申请时间
         }
-    },
-    "activity": {       --活动
+      },
+      "activity": {       --活动
         "trade": {     --联盟订单
             "sequence": {     --订单序列信息
                 "sequenceId": 1,
@@ -987,8 +987,8 @@ TAF联盟系统设计
                 }
             }
         }
-    },
-    "effective":1    --联盟是否有效  1：有效，0：无效
-    }    
+      },
+      "effective":1    --联盟是否有效  1：有效，0：无效
+     }    
 }
 ```
