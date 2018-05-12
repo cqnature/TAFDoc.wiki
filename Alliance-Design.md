@@ -930,7 +930,7 @@ TAF联盟系统设计
 }
 ```
 
-### 3.9 AllianceMessage.ConfirmApplication
+### 3.9 AllianceMessage.confirmApplication
 
 #### 3.9.1 接口名称
 确认申请
