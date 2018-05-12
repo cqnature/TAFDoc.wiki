@@ -9,9 +9,9 @@ TAF项目PVE系统设计
 用户数据字段`pve`
 ```
 {
-	"chapterId": 1,    --当前章节id
-	"stageId": 1,      --当前关卡id
-	"passed": false    --当前关卡是否通过
+    "chapterId": 1,    --当前章节id
+    "stageId": 1,      --当前关卡id
+    "passed": false    --当前关卡是否通过
 }
 ```
 
@@ -20,20 +20,20 @@ TAF项目PVE系统设计
 `pve.json`
 ```
 {
-	"config": {
-		"1" : {
-			"chapterId": 1,              --章节
-			"stage": {                   --关卡
-				"1": {
-					"stageId": 1,         --关卡id
-					"passRewardId": 1,    --通关奖励
-					"productLines": [ 101, 102 ]    --idle奖励
-				},
-				...
-			}
-		},
-		...
-	}
+    "config": {
+        "1" : {
+            "chapterId": 1,              --章节
+            "stage": {                   --关卡
+                "1": {
+                    "stageId": 1,         --关卡id
+                    "passRewardId": 1,    --通关奖励
+                    "productLines": [ 101, 102 ]    --idle奖励
+                },
+                ...
+            }
+        },
+        ...
+    }
 }
 ```
 
@@ -42,23 +42,23 @@ TAF项目PVE系统设计
 暂定只有战斗队列信息，自动战斗逻辑还需要和策划确认。
 ```
 {
-	"config": {
-		"1": {
-			"id": 1,
-			"battleTeam": {
-				"foreman": {
-					"foremanId": 1,    --对应监工配置id
-					"grade": 1,        --对应的星级
-					"level": 1,        --对应的等级
-					"weaponId": 1,     --对应武器配置id 可以为0
-					"armorId": 0,      --对应防具配置id 可以为0
-					"prop": {          -- 道具的配置id 例子: {propId = 3},{},{}
-					}
-				}
-			}
-		},
-		...
-	}
+    "config": {
+        "1": {
+            "id": 1,
+            "battleTeam": {
+                "foreman": {
+                    "foremanId": 1,    --对应监工配置id
+                    "grade": 1,        --对应的星级
+                    "level": 1,        --对应的等级
+                    "weaponId": 1,     --对应武器配置id 可以为0
+                    "armorId": 0,      --对应防具配置id 可以为0
+                    "prop": {          -- 道具的配置id 例子: {propId = 3},{},{}
+                    }
+                }
+            }
+        },
+        ...
+    }
 }
 ```
 
@@ -67,13 +67,13 @@ TAF项目PVE系统设计
 `unlockSystem.json`，增加pve解锁字段
 ```
 {
-	"config": {
-		...
-		"pve": {
-			"unlockId": 101
-		},
-		...
-	}
+    "config": {
+        ...
+        "pve": {
+            "unlockId": 101
+        },
+        ...
+    }
 }
 ```
 
@@ -81,8 +81,8 @@ TAF项目PVE系统设计
 生产线用户数据中增加pve类型的生产线
 ```
 {
-	"1": {
-		"id" : 1,                       --生产线实例id
+    "1": {
+        "id" : 1,                       --生产线实例id
         "configId" : 1,                 --生产线配置id
         "mantoId" : 1,                  --生产线所在矿层id
         "settleTime" : 15012134,        --生产线上次结算时间戳
@@ -92,7 +92,7 @@ TAF项目PVE系统设计
         "activated" : true,             --是否激活
         "type" : 0,                     --生产线类型 0-普通 1-道具 2-监工 3-广告buff 4-pve
         "foreignId" : 0                 --生产线外键id 
-	}
+    }
 }
 ```
 
@@ -119,22 +119,22 @@ pve战斗结束
 #### 2.1.3 输出参数
 ```
 {
-	"changeObject": {
-		--奖励发放后的物品变化，武器衣服道具的变化
-		--通关后生产线的变化
-		--pve数据变化
-		--银箱子变化，金箱子变化
-		--战斗队列变化
-	},
-	"slot": {
-	    "id": 4,
+    "changeObject": {
+        --奖励发放后的物品变化，武器衣服道具的变化
+        --通关后生产线的变化
+        --pve数据变化
+        --银箱子变化，金箱子变化
+        --战斗队列变化
+    },
+    "slot": {
+        "id": 4,
         "configId": 4,
         "chestLevel": 1,
         "unlockTime": 0,
         "isViewAd": false,
         "isInviteFb": false,
         "isVipEffect": false
-	}
+    }
 }
 ```
 
@@ -151,9 +151,9 @@ pve战斗结束
 #### 2.2.3 输出参数
 ```
 {
-	"changeObject": {
-		--金币和经验蛋变化
-		--生产线变化
-	}
+    "changeObject": {
+        --金币和经验蛋变化
+        --生产线变化
+    }
 }
 ```
