@@ -718,8 +718,8 @@ TAF联盟系统设计
 {
   "allianceData":{
      "allUserId":[1,2,3], --全部用户id
-     "userId":1          --加入的用户id
-   }    
+   },
+   "userId":1          --加入的用户id   
 }
 ```
 
@@ -766,9 +766,9 @@ TAF联盟系统设计
                     "sendMailTime": 325425646
                 }
             }
-        },
-      "userId":1,  --退出的用户id
-  }
+        }
+    },
+   "userId":1,  --退出的用户id
 }
 ```
 
@@ -798,9 +798,9 @@ TAF联盟系统设计
                     "sendMailTime": 325425646
                 }
             }
-       },
-    "userId":1,   --被更改角色的用户id
+       }
   }
+ "userId":1,   --被更改角色的用户id
 }
 ```
 
