@@ -94,19 +94,19 @@ TAF联盟系统设计
         "memberLimit": 50,     --成员个数限制
         "createCostId": 1,     --创建联盟消耗id
         "authority": {         --权限配置
-            "leader": 8191,    --首领权限，等于拥有的各个权限值求和。
-            "coLeader": 8043,   --副首领权限，等于拥有的各个权限值求和。
+            "leader": 16383,    --首领权限，等于拥有的各个权限值求和。
+            "coLeader": 16235,   --副首领权限，等于拥有的各个权限值求和。
             "mayor": 7712,      --警长权限，等于拥有的各个权限值求和。
             "member": 6144       --成员权限，等于拥有的各个权限值求和。
         },
         "authorityIds": {      --权限id，用于代码中枚举定义的参考，实际配置中不会配置进去。
             "settings": 1,
             "email": 2,
-            "promoteLeader": 4,
-            "promoteCoLeader": 8,
-            "demoteCoLeader": 16,
-            "promoteMayor": 32,
-            "demoteMayer": 64,
+            "promoteToLeader": 4,
+            "promoteToCoLeader": 8,
+            "demoteToMayor": 16,
+            "promoteToMayor": 32,
+            "demoteToMember": 64,
             "kickCoLeader": 128,
             "kickMayer": 256,
             "kickMember": 512,
