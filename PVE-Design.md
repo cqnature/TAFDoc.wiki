@@ -98,7 +98,7 @@ TAF项目PVE系统设计
 
 ## 2. 服务器接口设计
 
-### 2.1 Battle.pveEnd
+### 2.1 Pve.end
 
 #### 2.1.1 接口名称
 pve战斗结束
@@ -138,7 +138,7 @@ pve战斗结束
 }
 ```
 
-### 2.2 Battle.collect
+### 2.2 Pve.collect
 
 #### 2.2.1 接口名称
 收集pve挂机奖励
