@@ -90,7 +90,7 @@ TAF项目PVE系统设计
         "speed" : 1,                    --生产线生产速度
         "effectTime" : 15012133,        --生产线持续时间戳
         "activated" : true,             --是否激活
-        "type" : 0,                     --生产线类型 0-普通 1-道具 2-监工 3-广告buff 4-pve
+        "type" : 0,                     --生产线类型 0-普通 1-道具 2-监工 3-广告buff 4-矿层装扮 5-pve
         "foreignId" : 0                 --生产线外键id 
     }
 }
