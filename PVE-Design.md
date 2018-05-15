@@ -27,7 +27,7 @@ TAF项目PVE系统设计
                 "1": {
                     "stageId": 1,         --关卡id
                     "passRewardId": 1,    --通关奖励
-                    "productLines": [ 101, 102 ]    --idle奖励
+                    "abilities": [ 101, 102 ]    --idle奖励
                 },
                 ...
             }
