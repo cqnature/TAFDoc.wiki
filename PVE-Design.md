@@ -112,7 +112,7 @@ pve战斗结束
     "stageId": 1,     --关卡id
     "fightResult": "[1,2,3]", -- 结果 1->失败，2->平局，3->胜利
     -- userBattle 用户的队伍信息，道具携带和replay
-    "userBattle": "{\"battleTeam\":{\"foreman\":[{\"foremanId\":1,\"foremanInstanceId\":1},{\"foremanId\":2,\"foremanInstanceId\":2},{\"foremanId\":3,\"foremanInstanceId\":3}],\"prop\":[1,2]},\"replay\":\"saszxasaaskid\"}",
+    "userBattle": "{\"battleTeam\":{\"foreman\":[{\"foremanId\":1,\"foremanInstanceId\":1},{\"foremanId\":2,\"foremanInstanceId\":2},{\"foremanId\":3,\"foremanInstanceId\":3}],\"prop\":[1,2]}}",
     "usedProp": "[1,2]" -- 使用道具情况
 }
 ```
