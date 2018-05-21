@@ -1,0 +1,37 @@
+TD项目每日登陆奖励系统设计
+1. 数据结构设计
+1.1 用户数据设计
+
+用户数据字段dailyReward { "index": 0, --签到索引 "signInTime": 1, --签到的时间 "passed": false --当天是否已签到 }
+
+1.2 配置设计
+
+1.2.1 PVE配置
+
+dailyReward.json { "config":{ "day":[ -- 每天的奖励id 1, 2, 3, 4, 5 ] } }
+
+1.3 其他配置关联修改
+
+1.3.1 解锁配置
+
+unlockSystem.json，增加dailyReward解锁字段 { "config": { ... "dailyReward": { "unlockId": 101 }, ... } }
+
+2. 服务器接口设计
+2.1 DailyReward.signIn
+
+2.1.1 接口名称
+
+每日签到 每天登陆签到接口，并且获得对应的签到奖励
+
+2.1.2 输入参数
+
+{
+    "userId": 1,      -- 用户id
+}
+2.1.3 输出参数
+
+{
+    "changeObject": {
+        --奖励发放后的物品变化，武器衣服道具的变化
+    }
+}
