@@ -67,5 +67,5 @@
 }
 ```
 
-## 3. 流程图
+## 3. UI流程图
 ![liuchengtu](http://wx3.sinaimg.cn/mw690/0060lm7Tly1frj0sze8pjj30q20kmq42.jpg)
