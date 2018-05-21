@@ -6,9 +6,10 @@
 用户数据字段`dailyReward`
 ```
 {
-    "index": 0,    		--签到索引
+    "index": 0,    		 --签到索引
+    "sequenceId": 1,    --奖励序列id
     "checkInTime": 1,   --签到的时间
-    "passed": false    --当天是否已签到
+    "passed": false     --当天是否已签到
 }
 ```
 
@@ -18,13 +19,11 @@
 ```
 {
     "config":{
-        "day":[ -- 每天的奖励id
-            1,
-            2,
-            3,
-            4,
-            5
-        ]
+        "startSequenceId": 1, 起始序列id
+        "endSequence": 1, 结束序列
+        "sequence":{
+           "1":{1,2,3,4,5,6,7,8,9}
+        }
     }
 }
 ```
