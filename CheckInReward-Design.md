@@ -3,7 +3,7 @@
  
 ## 1. 数据结构设计
 ### 1.1 用户数据设计
-用户数据字段`dailyReward`
+用户数据字段`checkInReward`
 ```
 {
     "index": 0,    		 --签到索引
@@ -15,7 +15,7 @@
 
 ### 1.2 配置设计
 #### 1.2.1 PVE配置
-`dailyReward.json`
+`checkInReward.json`
 ```
 {
     "config":{
@@ -35,7 +35,7 @@
 {
     "config": {
         ...
-        "dailyReward": {
+        "checkInReward": {
             "unlockId": 101
         },
         ...
@@ -45,7 +45,7 @@
 
 ## 2. 服务器接口设计
 
-### 2.1 DailyReward.checkIn
+### 2.1 CheckInReward.checkIn
 
 #### 2.1.1 接口名称
 每日签到
