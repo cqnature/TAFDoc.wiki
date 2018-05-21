@@ -6,10 +6,12 @@
 用户数据字段`checkInReward`
 ```
 {
-    "index": 0,    		 --签到索引
-    "sequenceId": 1,    --奖励序列id
-    "checkInTime": 1,   --签到的时间
-    "passed": false     --当天是否已签到
+    "sequence": { -- 序列循环数据
+        "sequenceId": 1,
+        "sequenceIndex": 0
+    },
+    "checkInTime": 0, -- 签到时间
+    "checkIn": false  -- 是否已签到
 }
 ```
 
@@ -18,11 +20,27 @@
 `checkInReward.json`
 ```
 {
-    "config":{
-        "startSequenceId": 1, 起始序列id
-        "endSequence": 1, 结束序列
-        "sequence":{
-           "1":{1,2,3,4,5,6,7,8,9}
+    "initData": {
+        "sequence": { -- 序列循环数据
+            "sequenceId": 1,
+            "sequenceIndex": 0
+        },
+        "checkInTime": 0, -- 签到时间
+        "checkIn": false  -- 是否已签到
+    },
+    "config": {
+        "sequence": {
+            "start": 1,
+            "end": 1,
+            "loopStart": 1,
+            "loopEnd": 1,
+            "list": {
+                "1": [
+                    1,
+                    2,
+                    3
+                ]
+            }
         }
     }
 }
