@@ -7,7 +7,7 @@
 ```
 {
     "index": 0,    		--签到索引
-    "signInTime": 1,   --签到的时间
+    "checkInTime": 1,   --签到的时间
     "passed": false    --当天是否已签到
 }
 ```
@@ -46,7 +46,7 @@
 
 ## 2. 服务器接口设计
 
-### 2.1 DailyReward.signIn
+### 2.1 DailyReward.checkIn
 
 #### 2.1.1 接口名称
 每日签到
