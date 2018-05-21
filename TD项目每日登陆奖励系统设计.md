@@ -69,3 +69,24 @@
 
 ## 3. UI流程图
 ![liuchengtu](http://wx3.sinaimg.cn/mw690/0060lm7Tly1frj0sze8pjj30q20kmq42.jpg)
+
+## 4. 具体判断逻辑
+```
+bool canCheckIn = false;
+bool unlock = 解锁系统获得结果
+if (unlock) {
+	canCheckIn = true;
+}
+bool curCheckInTime = 根据checkInTime，获取第2天的时间，
+例如签到的时间是 早上2018-05-21-08:30:30，
+那么就获取2018-05-22-00:00:00的时间
+
+if (curCheckInTime <= 当前时间 && passed) {
+	canCheckIn = true;
+} else if (!passed) {
+	canCheckIn = true;
+} else {
+	canCheckIn = false;
+}
+
+```
