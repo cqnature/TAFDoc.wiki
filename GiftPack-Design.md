@@ -83,7 +83,7 @@ TAF礼包系统设计
 ```
 
 ## 2.接口设计
-### 2.1 GiftPack.buy
+### 2.1 GiftPack.canBuy
 
 #### 2.1.1 接口名称
 购买礼包
@@ -98,47 +98,6 @@ TAF礼包系统设计
 #### 2.1.3 输出参数
 ```
 {
-    "changeObject": {
-        "shop": {
-            "1" : {
-                "id": 1,
-                "buyCount": 1      --商品购买次数增加
-            }
-        },
-        "giftPack": {
-            "1": {
-                "id": 1,
-                "buyCount": 1,
-            }
-        }
-        "其他模块数据变更"
-    }
-}
-```
-
-### 2.2 GiftPack.refresh
-
-#### 2.2.1 接口名称
-刷新礼包
-
-#### 2.2.2 接口参数
-```
-{
-    无
-}
-```
-
-#### 2.1.3 输出参数
-```
-{
-    "changeObject": {
-        "giftPack": {
-            "1": {
-                "id": 1,
-                "buyCount": 0,
-                "effectTime": 150123125123
-            }
-        }
-    }
+    "result": false/true   --是否可以购买
 }
 ```
