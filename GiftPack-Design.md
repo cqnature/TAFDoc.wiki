@@ -31,7 +31,8 @@ TAF礼包系统设计
         "1": {
             "id": 1,          --礼包id
             "productId": 1,   --商品id
-            "effectTime": 7200，--持续时间
+            "type": "cultivatePack", --礼包类型
+            "effectTime": 7200,  --持续时间
             "refreshTime": 7200, --刷新购买次数时间，0则不需要刷新
             "buyLimit": 3,    --购买上限，和refreshTime配合使用，表示在refreshTime的时间内可以购买buyLimit次数，0则没有上限，不需要刷新
             "off": 0.8,       --折扣
