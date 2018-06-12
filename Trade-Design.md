@@ -45,7 +45,7 @@
             "1": {
                 "level": 1,
                 "10": {
-                       "precent": 10
+                       "precent": 10,
                        "groupId": {
                         "1": [
                             1, 
@@ -63,7 +63,7 @@
             "1": {    --等级
                 "level": 1,
                 "10": {    --百分比，数字
-                       "precent": 10
+                       "precent": 10,
                        "groupId": {    --分组包含订单id信息
                         "1": [    --分组配置id
                             1,     --订单configId
