@@ -75,8 +75,8 @@
         },
         "orderPools": {    --订单配置
             "1": {    --等级
-                "1": {
-                    "configId": 1,
+                "1": {    --order订单Id
+                    "id": 1,
                     "rewardId": 2001,
                     "superTradeMultiple": 1,
                     "superTradeDuration": 0,
@@ -91,11 +91,9 @@
         },
         "exchangePools": {    --exchange订单配置
             "1": {    --等级
-                "1": {
-                    "configId": 1,
+                "1": {    --exchange订单Id
+                    "id": 1,
                     "rewardId": 2001,
-                    "superTradeMultiple": 1,
-                    "superTradeDuration": 0,
                     "list": [
                         {
                             "key": "ore1",
