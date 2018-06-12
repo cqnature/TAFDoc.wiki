@@ -20,8 +20,6 @@
             "1": {    --订单id
                 "id": 1,
                 "unlocked": false,
-                "cooldowning": false,
-                "cooldown": 0,
                 "configId": 0,
                 "createLevel": 1,
                 "superTradeMultiple": 1,
