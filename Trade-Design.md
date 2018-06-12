@@ -33,7 +33,7 @@
             "configId": 1,    --exchange分组配置id
             "remainTradeId": [2, 3]    --exchange剩余未完成订单配置id
         },
-        "group": {    --订单分组信息
+        "orderGroup": {    --订单分组信息
             "createLevel": 1,    --exchange分组创建等级
             "createPrecent": 10,    --exchange分组创建百分比
             "configId": 1,    --分组配置id
@@ -41,6 +41,24 @@
         }
     },
     "config": {
+        "orderGroup": {    --订单分组配置
+            "1": {
+                "level": 1,
+                "10": {
+                       "precent": 10
+                       "groupId": {
+                        "1": [
+                            1, 
+                            2
+                        ],
+                        "2": [
+                            3, 
+                            4
+                        ]
+                    }
+                }
+            }
+        },
         "exchangeGroup": {    --exchange分组配置
             "1": {    --等级
                 "level": 1,
@@ -59,25 +77,7 @@
                 }
             }
         },
-        "group": {    --订单分组配置
-            "1": {
-                "level": 1,
-                "10": {
-                       "precent": 10
-                       "groupId": {
-                        "1": [
-                            1, 
-                            2
-                        ],
-                        "2": [
-                            3, 
-                            4
-                        ]
-                    }
-                }
-            }
-        },
-        "pools": {    --订单配置
+        "orderPools": {    --订单配置
             "1": {
                 "level": 1,
                 "1": {
