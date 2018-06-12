@@ -28,10 +28,14 @@
         },
         "exchangeGroup": {    --exchange分组信息
             "refreshTime": 15343544,    --exchange分组最后刷新时间，时间戳
+            "createLevel": 1,    --exchange分组创建等级
+            "createPrecent": 10,    --exchange分组创建百分比
             "configId": 1,    --exchange分组配置id
             "remainTradeId": [2, 3]    --exchange剩余未完成订单配置id
         },
         "group": {    --订单分组信息
+            "createLevel": 1,    --exchange分组创建等级
+            "createPrecent": 10,    --exchange分组创建百分比
             "configId": 1,    --分组配置id
             "remainTradeId": [4, 5]    --剩余未完成订单配置id
         }
