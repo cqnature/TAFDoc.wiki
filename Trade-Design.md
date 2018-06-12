@@ -42,10 +42,8 @@
     },
     "config": {
         "orderGroup": {    --订单分组配置
-            "1": {
-                "level": 1,
-                "10": {
-                       "precent": 10,
+            "1": {    --等级
+                "10": {    --百分比，数字
                        "groupId": {
                         "1": [
                             1, 
@@ -61,9 +59,7 @@
         },
         "exchangeGroup": {    --exchange分组配置
             "1": {    --等级
-                "level": 1,
                 "10": {    --百分比，数字
-                       "precent": 10,
                        "groupId": {    --分组包含订单id信息
                         "1": [    --分组配置id
                             1,     --订单configId
@@ -78,8 +74,7 @@
             }
         },
         "orderPools": {    --订单配置
-            "1": {
-                "level": 1,
+            "1": {    --等级
                 "1": {
                     "configId": 1,
                     "rewardId": 2001,
@@ -95,8 +90,7 @@
             }
         },
         "exchangePools": {    --exchange订单配置
-            "1": {
-                "level": 1,
+            "1": {    --等级
                 "1": {
                     "configId": 1,
                     "rewardId": 2001,
