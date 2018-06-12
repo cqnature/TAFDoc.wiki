@@ -28,18 +28,36 @@
                 "superTradeEndTime": 0
             }
         },
-        "exchangeGroup": {
-            "refreshTime": 15343544,
-            "configId": 1,
-            "remainTradeId": [2, 3]
+        "exchangeGroup": {    --exchange分组信息
+            "refreshTime": 15343544,    --exchange分组最后刷新时间，时间戳
+            "configId": 1,    --exchange分组配置id
+            "remainTradeId": [2, 3]    --exchange剩余未完成订单配置id
         },
-        "group": {
-            "configId": 1,
-            "remainTradeId": [4, 5]
+        "group": {    --订单分组信息
+            "configId": 1,    --分组配置id
+            "remainTradeId": [4, 5]    --剩余未完成订单配置id
         }
     },
     "config": {
-        "group": {
+        "exchangeGroup": {    --exchange分组配置
+            "1": {    --等级
+                "level": 1,
+                "10": {    --百分比，数字
+                       "precent": 10
+                       "groupId": {    --分组包含订单id信息
+                        "1": [    --分组配置id
+                            1,     --订单configId
+                            2
+                        ],
+                        "2": [
+                            3, 
+                            4
+                        ]
+                    }
+                }
+            }
+        },
+        "group": {    --订单分组配置
             "1": {
                 "level": 1,
                 "10": {
@@ -57,7 +75,7 @@
                 }
             }
         },
-        "pools": {
+        "pools": {    --订单配置
             "1": {
                 "level": 1,
                 "1": {
@@ -74,7 +92,7 @@
                 }
             }
         },
-        "exchangePools": {
+        "exchangePools": {    --exchange订单配置
             "1": {
                 "level": 1,
                 "1": {
