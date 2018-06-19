@@ -11,10 +11,11 @@ TAF武器防具系统设计
 {
     "main": {
         "1": {            
-            "id": 1,             --武器实例id
-            "configId": 1,       --武器配置id
-            "level": 1,          --当前等级
-            "skillId":  1,       --技能id，从技能池中选择
+            "id": 1,                 --武器实例id
+            "configId": 1,           --武器配置id
+            "foremanInstanceId": 1,  -- 监工实例id
+            "level": 1,              --当前等级
+            "skillId":  1,          --技能id，从技能池中选择
             "mainPropertyId": 1,   --主属性id
             "mainRan": 0.8,        --主属性随机值
             "subPropertyId": 1,    --特殊属性id
@@ -74,6 +75,7 @@ TAF武器防具系统设计
         "1": {            
             "id": 1,             --防具实例id
             "configId": 1,       --防具配置id
+            "foremanInstanceId": 1,  -- 监工实例id
             "level": 1,          --当前等级
             "skillId":  1,       --技能id，从技能池中选择
             "mainPropertyId": 1,   --主属性id
