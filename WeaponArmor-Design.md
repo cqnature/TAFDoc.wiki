@@ -41,7 +41,7 @@ TAF武器防具系统设计
     },
     "skillPool": {
         "1": [                --星级, 一共6星
-            101,102,103       --技能id池，对应skill.json里面的技能id
+            101,102,103       --技能id池，对应equipmentSkill.json里面的技能id
         ],
         ...
     },
@@ -95,7 +95,7 @@ TAF武器防具系统设计
     },
     "skillPool": {
         "1": [                --星级, 一共6星
-            101,102,103       --技能id池，对应skill.json里面的技能id
+            101,102,103       --技能id池，对应equipmentSkill.json里面的技能id
         ],
         ...
     },
