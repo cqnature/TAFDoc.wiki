@@ -64,8 +64,10 @@ TAF武器防具系统设计
         }
      }，
      "upgradeSuccessRate": { --升级成功率
-        "1":1,
-        "2":0.9,
+        "1": {
+          "successWeights": 100,
+          "failureWeights": 0
+        }
      }
 }
 ```
@@ -128,10 +130,11 @@ TAF武器防具系统设计
         }
      },
      "upgradeSuccessRate": { --升级成功率
-        "1":1,
-        "2":0.9,
+        "1": {
+          "successWeights": 100,
+          "failureWeights": 0
+        }
      }
-
 }
 ```
 
