@@ -67,8 +67,7 @@ TAF西部商店系统设计
                             "objectId": 1,
                             "rewardId": 1,  --填充的物品和物品个数
                             "costId": 1,    --消耗的资源
-                            "weight": 100,   --随机的权重
-                            "instanceType": "weapon"   --对应instaceData数据生成方式, 默认为none
+                            "weight": 100   --随机的权重
                         },
                         ...
                     }
