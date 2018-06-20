@@ -50,6 +50,7 @@ TAF西部商店系统设计
         "refreshTime": 0      --0表示初始化值，还未刷新商店
     },
     "config": {
+        "refreshTime": 3600,    --刷新间隔时间, 秒
         "1": {
             "id": 1,          --槽位id
             "unlockCostId": 1001      --解锁槽位消耗资源id
