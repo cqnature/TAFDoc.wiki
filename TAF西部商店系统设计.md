@@ -29,7 +29,7 @@ TAF西部商店系统设计
         ...
     },
     "refreshTime": 15000232423,    --刷新时间
-    "refreshUserLevel": 1    --刷新时的用户等级
+    "refreshSiftPoolLevel": 1    --刷新时对应的配置等级，对应 siftPool 的 userLevel
 }
 ```
 
