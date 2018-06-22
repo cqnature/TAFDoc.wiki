@@ -49,7 +49,7 @@ TAF西部商店系统设计
             ...
         },
         "refreshTime": 0,      --0表示初始化值，还未刷新商店
-        "refreshUserLevel": 1    --刷新时的用户等级
+        "refreshSiftPoolLevel": 1    --刷新时的用户等级
     },
     "config": {
         "intervalTime": 3600,    --刷新间隔时间, 秒
