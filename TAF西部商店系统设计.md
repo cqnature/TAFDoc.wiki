@@ -48,7 +48,7 @@ TAF西部商店系统设计
             },
             ...
         },
-        "refreshTime": 0,      --0表示初始化值，还未刷新商店
+        "intervalTime": 0,      --0表示初始化值，还未刷新商店
         "refreshUserLevel": 1    --刷新时的用户等级
     },
     "config": {
