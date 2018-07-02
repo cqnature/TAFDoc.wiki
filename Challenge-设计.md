@@ -22,7 +22,9 @@
 ### 1.2 配置设计
 #### 1.2.1 vip配置
 `challenge.json`
-1.type = {
+
+```
+type = {
 	upgradeUserLevel = 用户等级升级指定等级
 	unlockMantoLayer = 解锁指定矿层
 	replaceMantoForemanCount = 更换矿层牛仔次数
@@ -41,6 +43,7 @@
 	hasFriendsCount = 累计拥有朋友个数
 	upgradeVIPLevel = 提升VIP指定等级
 }
+```
 
 ```
 {
