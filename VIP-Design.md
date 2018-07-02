@@ -49,12 +49,12 @@
             "scoreLevel": {  -- 积分对应vip等级
                 "0": {  -- vip等级
                     "level": 0,
-                    "socre": 0  -- 所需最低积分
+                    "score": 0  -- 所需最低积分
                 },
                 "1": {  -- vip等级
                     "level": 1,
                     "rewardId": 1,  -- 达到等级时发放一次性奖励id
-                    "socre": 50  -- 所需最低积分
+                    "score": 50  -- 所需最低积分
                 }
             }
         }
