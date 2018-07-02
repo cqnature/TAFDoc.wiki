@@ -58,6 +58,38 @@
                 }
             }
         }
+    },
+    "privilegeConfig": {  -- 特权配置，根据用户的vip等级遍历levelConfig中是否存在此等级配置判断是否拥有此项特权
+        "1": {  -- 跳过广告特权
+            "id": 1,  -- 特权id
+            "levelConfig": {  -- vip等级对应次数
+                "1":{  -- vip等级
+                    "vipLevel": 1,
+                    "count": 2
+                },
+                .......
+            }
+        },
+        "2": {  -- 免费加速合成物特权
+            "id": 2,  -- 特权id
+            "levelConfig": {  -- vip等级对应次数
+                "2":{  -- vip等级
+                    "vipLevel": 2,
+                    "rewardId": 1
+                },
+                .......
+            }
+        },
+        "3": {  -- 增加exchange订单获得特权
+            "id": 3,  -- 特权id
+            "levelConfig": {  -- vip等级对应加成百分比
+                "1":{  -- vip等级
+                    "vipLevel": 1,
+                    "modulus": 10  -- 加成百分比，计算时取 1+配置系数/100 计算获得总数
+                },
+                .......
+            }
+        },
     }
 }
 ```
