@@ -22,6 +22,26 @@
 ### 1.2 配置设计
 #### 1.2.1 vip配置
 `challenge.json`
+1.type = {
+	upgradeUserLevel = 用户等级升级指定等级
+	unlockMantoLayer = 解锁指定矿层
+	replaceMantoForemanCount = 更换矿层牛仔次数
+	complexCount = 合成次数
+	upgradeForemanLevel = 升级任意监工指定等级
+	foremanMaxLevelCount = 任意满级监工个数
+	upgradeForemanGrade = 监工升到指定星级
+	upgradeEquipmentLevel = 装备升级指定等级
+	completeTradeCount = 完成订单次数
+	completeSuperTradeCount = 完成超级订单次数
+	passChapter = 通过章节关卡
+	westShopBuyCount = 西部商店购买次数
+	leagueMedalCount = 累计联盟勋章次数
+	cupRankVictoryCount = 总榜胜利次数
+	completeAlianceTradeCount = 完成联盟订单次数
+	hasFriendsCount = 累计拥有朋友个数
+	upgradeVIPLevel = 提升VIP指定等级
+}
+
 ```
 {
     "initData": {
