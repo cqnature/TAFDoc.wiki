@@ -42,6 +42,12 @@ type = {
 	completeAlianceTradeCount = 完成联盟订单次数
 	hasFriendsCount = 累计拥有朋友个数
 	upgradeVIPLevel = 提升VIP指定等级
+	promoteLeague = 晋升到指定联赛id
+	productionOreCount = 挖出指定矿石id的个数
+	unlockOreCount = 解锁多种矿石
+	unlockComplexCount = 解锁多种合成物
+	leaguePlunderGoldCount = 联赛掠夺金币累计
+	equipmentGradeMaxLevel = 指定装备星级满级
 }
 ```
 
