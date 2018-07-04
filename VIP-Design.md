@@ -39,6 +39,7 @@
         "1": {  -- VIP月卡配置
             "vipId": 1,
             "productId": 1,
+            "rewardId": 1,  -- 购买时发放一次性奖励id
             "dailyRewardId": 401,
             "duration": 2592000,
             "multiplier": 2
@@ -53,7 +54,6 @@
                 },
                 "1": {  -- vip等级
                     "level": 1,
-                    "rewardId": 1,  -- 达到等级时发放一次性奖励id
                     "score": 50  -- 所需最低积分
                 }
             }
