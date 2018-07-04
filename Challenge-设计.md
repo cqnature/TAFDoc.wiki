@@ -8,10 +8,10 @@
     "main": {
         "1": { -- 成就id
             "id": 1, -- 成就id
-            "count": 0, -- 累计次数或者等级
             "condition": { -- 对应配置条件
                 "1": { -- 条件id
                     "claim": false -- 是否领取
+                    "count": 0, -- 累计次数或者等级
                 }
             }
         }
@@ -57,10 +57,10 @@ type = {
         "main": {
             "1": {
                 "id": 1,
-                "count": 0,
                 "condition": {
                     "1": {
-                        "claim": false
+                        "claim": false,
+                        "count": 0,
                     }
                 }
            }
