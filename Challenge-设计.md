@@ -48,6 +48,7 @@ type = {
 	unlockComplexCount = 解锁多种合成物
 	leaguePlunderGoldCount = 联赛掠夺金币累计
 	equipmentGradeMaxLevel = 指定装备星级满级
+        foremanGradeMaxLevelCount = 牛仔指定星级满级累计
 }
 ```
 
