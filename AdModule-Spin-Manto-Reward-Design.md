@@ -15,9 +15,10 @@ TAF矿层广告系统设计
 ```
 {
     "redisData": {
-        "mantoSpinReward": {
-            "count": 1     --已观看次数
-        }
+        "adModule": {
+            "spinMantoRewardCount": 1     --已观看次数
+        },
+        ...
     }
 }
 ```
@@ -40,6 +41,7 @@ TAF矿层广告系统设计
                 },
                 ...
             },
+            "triggerLimit": 5,   --矿层广告触发次数上限
             "disappearTime": 600,   --矿层广告出现后消失时间
             "appearInterval Time": 600,   --矿层广告触发间隔时间
         },
