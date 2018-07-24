@@ -31,7 +31,7 @@ TAF矿层广告系统设计
             "pools": {      --抽取奖励池
                 "1": {      --用户等级
                     "level":  1,
-                    "config":  {
+                    "config": {
                         "1": {      --奖励id
                             "rewardId": 1,
                             "weight": 10      --抽取权重
@@ -43,7 +43,7 @@ TAF矿层广告系统设计
             },
             "triggerLimit": 5,   --矿层广告触发次数上限
             "disappearTime": 600,   --矿层广告出现后消失时间
-            "appearInterval Time": 600,   --矿层广告触发间隔时间
+            "appearIntervalTime": 600,   --矿层广告触发间隔时间
         },
         ...
     }
