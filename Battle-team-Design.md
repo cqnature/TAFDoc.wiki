@@ -103,7 +103,7 @@ TAF战斗队伍数据设计
 #### 2.1.2 输入参数
 ```
 {
-    "key": pve/league/cupRank/trial
+    "mode": pve/league/cupRank/trial
     "teams": "[1,2,3]" //压缩过的json 
 }
 ```
