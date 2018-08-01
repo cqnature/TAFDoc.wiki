@@ -1,109 +1,195 @@
-订单设计
+TAF订单系统设计
 ===
+@(仕事中)[马克飞象, 设计, 订单]
 
-[COKE TSANG]
+[TOC]
 
 ## 1. 数据结构设计
 
 ### 1.1 用户数据
+
 ```
 {
-    
+    "main": {
+        "1": {
+            "id": 1,
+            "unlocked": false,
+            "superTradeEndTime": 0,
+            "tradeId": 0
+        },
+        ...
+        "101": {
+            "id": 1,
+            "unlocked": false,
+            "superTradeEndTime": 0,
+            "tradeId": 0
+        },
+        ...
+    },
+    "orderGroup": {
+        "nextRefreshTime": 0,            --下一订单组集合刷新时间
+        "sectionId": 0,
+        "setId": 0,
+        "groupId": 0,
+        "remainTradeId": []
+    },
+    "exchangeGroup": {
+        "refreshTime": 0,
+        "nextRefreshTime": 0,
+        "sectionId": 0,
+        "setId": 0,
+        "groupId": 0,
+        "remainTradeId": []
+    },
+    "triggerNextSection": false,     --是否触发下一分段
+    "refreshTradeSetCount": 0,       --刷新普通订单组集合个数
+    "refreshExchangeSetCount": 0,    --刷新exchange订单组集合个数
+    "refreshTradeGroupCount": 0,
+    "refreshFoodTradeGroupCount": 0,
+    "completeFoodTradeCount": 0,
+    "completeFoodSuperTradeCount": 0
 }
 ```
 
-### 1.2 配置
+### 1.2 订单配置
+
 ```
 {
-  "initData": {
-    "main": {
-      "1": {--订单槽id
-        "id": 1,
-        "unlocked": false,
-        "configId": 0,
-        "createLevel": 1,
-        "superTradeMultiple": 1,
-        "superTradeEndTime": 0
-      }
-    },
-    "orderGroup": {--订单分组信息
-      "createLevel": 0,--exchange分组创建等级
-      "createPercent": 0,--exchange分组创建百分比
-      "configId": 0,--分组配置id
-      "remainTradeId": [4, 5]--剩余未完成订单配置id
-    },
-    "exchangeGroup": {    --exchange分组信息
-      "refreshTime": 0,--exchange分组最后刷新时间，时间戳
-      "createLevel": 0,--exchange分组创建等级
-      "createPercent": 0,--exchange分组创建百分比
-      "configId": 0,--exchange分组配置id
-      "remainTradeId": [4, 5]--exchange剩余未完成订单配置id
-    },
-    "completeCount": 0,
-    "currentTradeId": 0,
-    "superTradeList": {}
-  },
-  "config": {
-    "1": {
-      "id": 1,
-      "type": "trade"
-    }
-  },
-  "orderGroup": {    --订单分组配置
-    "1": {    --等级
-      "100": {    --百分比，数字
-        "groupId": {    --分组包含订单id信息
-          "1": [    --分组配置id
-            1,     --订单configId
-            2,
-            3
-          ]
+    "initData" : {                   --初始化数据
+        {
+            "main": {
+                "1": {               --普通订单槽位
+                    "id": 1,
+                    "unlocked": false,
+                    "superTradeEndTime": 0,
+                    "tradeId": 0
+                },
+                ...
+                "101": {             --exchange订单槽位
+                    "id": 1,
+                    "unlocked": false,
+                    "superTradeEndTime": 0,
+                    "tradeId": 0
+                },
+                ...
+            },
+            "orderGroup": {
+                "nextRefreshTime": 0,            --下一订单组集合刷新时间
+                "sectionId": 0,
+                "setId": 0,
+                "groupId": 0,
+                "triggerNextSection": false,     --是否触发下一分段
+                "remainTradeId": []
+            },
+            "exchangeGroup": {
+                "refreshTime": 0,
+                "nextRefreshTime": 0,
+                "sectionId": 0,
+                "setId": 0,
+                "groupId": 0,
+                "remainTradeId": []
+            },
+            "triggerNextSection": false,     --是否触发下一分段
+            "refreshTradeSetCount": 0,       --刷新普通订单组集合个数
+            "refreshExchangeSetCount": 0,    --刷新exchange订单组集合个数
+            "refreshTradeGroupCount": 0,
+            "refreshFoodTradeGroupCount": 0,
+            "completeFoodTradeCount": 0,
+            "completeFoodSuperTradeCount": 0
         }
-      }
-    }
-  },
-  "exchangeGroup": {    --exchange分组配置
-    "1": {    --等级
-      "30": {    --百分比，数字
-        "groupId": {    --分组包含订单id信息
-          "1": [    --分组配置id
-            1,     --订单configId
-            2,
-            3
-          ]
+    },
+    "refreshOrderTradeLimitLevel": 3,      --
+    "config": {
+        "1": {
+            "id": 1,                  --槽位id
+            "type": "trade"           --trade-普通订单,exchange-exchange订单
+        },
+        ...
+    },
+    "setRefreshConfig": {
+        "trade": {
+            "prepare": [0, 100, 300],
+            "intervalTime": 14400
+        },
+        "exchange": {
+            "prepare": [0, 100, 300],
+            "intervalTime": 14400
         }
-      }
+    },
+    "requireSections": {
+        "1": {
+            "sectionId": 1,
+            "nextRequire": {
+                "grade": 10,
+                "level": 100
+            },
+            "order": {
+                "sets": {
+                    "1": {
+                        "setId": 1,
+                        "groups": {
+                            "1": {
+                                "groupId": 1
+                                "tradeIds": {
+                                    "1": {
+                                        "tradeId": 1,
+                                        "rewardId": 3000001,
+                                        "superTradeMultiple": 1,
+                                        "superTradeDuration": 0,
+                                        "list": [
+                                            {
+                                                "key": "ore1",
+                                                "count": "2"
+                                            },
+                                            ...
+                                        ]
+                                    },
+                                    ...
+                                },
+                            },
+                            ...
+                        }
+                        "setRewardId": 1
+                    },
+                    ...
+                }
+            },
+            "exchange": {
+                "sets": {
+                    "1": {
+                        "setId": 1,
+                        "groups": {
+                            "1": {
+                                "groupId": 1
+                                "tradeIds": {
+                                    "1": {
+                                        "tradeId": 1,
+                                        "rewardId": 3000001,
+                                        "superTradeMultiple": 1,
+                                        "superTradeDuration": 0,
+                                        "list": [
+                                            {
+                                                "key": "ore1",
+                                                "count": "2"
+                                            },
+                                            ...
+                                        ]
+                                    },
+                                    ...
+                                },
+                            },
+                            ...
+                        }
+                    },
+                    ...
+                }
+            }
+        }
     }
-  },
-  "orderPools": {    --订单配置
-    "1": {    --等级
-      "1": {    --order订单Id
-        "id": 1,
-        "rewardId": 2001,
-        "superTradeMultiple": 1,
-        "superTradeDuration": 0,
-        "list": [
-          {
-            "key": "ore1",
-            "count": 2
-          }
-        ]
-      }
-    }
-  },
-  "exchangePools": {    --exchange订单配置
-    "1": {    --等级
-      "1": {    --order订单Id
-        "id": 1,
-        "rewardId": 5001,
-        "list": [
-          {
-            "key": "ore1",
-            "count": 2
-          }
-        ]
-      }
-    }
-  }
 }
 ```
+
+## 2. 接口设计
+
+订单没有新接口
+订单组集合中的所有订单组完成后，则获得订单组集合奖励
