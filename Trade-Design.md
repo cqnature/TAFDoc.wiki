@@ -2,14 +2,46 @@ TAF订单系统设计
 ===
 
 
+[TOC]
+
 ## 1. 数据结构设计
 
 ### 1.1 用户数据
 
 ```
-{
-
-}
+    {
+        "main": {
+            "1": {
+                "id": 1,
+                "unlocked": false,
+                "tradePoolId": 0,
+            },
+            ...
+        },
+        "superTradeMultiple": 1,      --超级订单奖励倍数
+        "superTradeEndTime": 0,      --超级订单完成截止时间
+        "sectionId": 1,     --阶段id
+        "groupSequenceId": 1     --订单组序列id
+        "currentGroupId": 1     --当前正在做订单组id
+        "refreshSectionTime": 0     --订单阶段刷新时间, 0代表不需要刷新
+        "section": {     --阶段全部订单组
+            "1": {     --订单组id
+                "id": 1，
+                "tradePool": {     --订单组全部订单池，填充到订单槽后立即删除
+                    "1": {     --订单池id
+                        "id": 1，
+                        "list": [     --订单内容
+                            {
+                                "key": "ore1",     --订单要求物品, objectKey
+                                "count": 10     --订单要求数量
+                            }
+                        ]
+                    }
+                }
+            }
+            ...
+        }
+    }
 ```
 
 ### 1.2 订单配置
@@ -17,7 +49,7 @@ TAF订单系统设计
 ```
 {
     "initData" : {     --初始化数据
-    
+
     },
     "config": {
         "common": {     --通用配置
@@ -46,6 +78,7 @@ TAF订单系统设计
                 "onMantoCowboyLevel": 20,     --矿层牛仔总等级数
                 "superTradeIntervalCount": -1,     --超级订单出现间隔订单组数, -1 代表不出现超级订单组
                 "superTradeDuration": 600,     --超级订单持续时间
+                "superTradeMultiple": 1,     --超级订单倍数
                 "oreTotalCount": 1000,     --矿石总数量
                 "complexTotalCount": {     --各级合成物总数量 complexLevel -> count
                     "1": 100,
