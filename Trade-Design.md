@@ -57,7 +57,7 @@ TAF订单系统设计
                 "groupSequence": {     --订单组序列
                     "1": {     --订单组序列id
                         "id": 1,
-                        "groupTypeId": 1     --对应common配置种订单组类型id
+                        "groupTypeId": 1     --对应common配置中订单组类型id
                     },
                     ...
                 }
