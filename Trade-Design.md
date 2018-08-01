@@ -2,8 +2,6 @@ TAF订单系统设计
 ===
 
 
-[TOC]
-
 ## 1. 数据结构设计
 
 ### 1.1 用户数据
@@ -30,6 +28,7 @@ TAF订单系统设计
             },
             "unitSectionGroupCount": 10,     --单个阶段订单组数
             "unitGroupTradeCount": 8,     --单个订单组订单数
+            "setctionFinishCd": 1     --阶段完成冷却时间
             "groupType": {     --订单组类型
                 "1": {     --订单组类型id
                     "id": 1,
@@ -42,6 +41,7 @@ TAF订单系统设计
         "section": {     --阶段配置
             "1": {
                 "id": 1     --阶段id
+                "setctionFinishRewardId": 1     --阶段完成奖励id
                 "onMantoCowboyGrade": 8,     --矿层牛仔总星级数
                 "onMantoCowboyLevel": 20,     --矿层牛仔总等级数
                 "superTradeIntervalCount": -1,     --超级订单出现间隔订单组数, -1 代表不出现超级订单组
