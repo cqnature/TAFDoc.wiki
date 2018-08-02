@@ -16,7 +16,6 @@ TAF订单系统设计
         },
         "superTradeMultiple": 1,      --超级订单奖励倍数
         "superTradeEndTime": 0,      --超级订单完成截止时间
-        "groupSequenceId": 1     --订单组序列id
         "currentSectionId": 1,     --当前阶段id
         "currentSetId": 1,     --当前组集id
         "currentGroupId": 1,     --当前订单组id
