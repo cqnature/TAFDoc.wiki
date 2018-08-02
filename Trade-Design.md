@@ -72,7 +72,7 @@ TAF订单系统设计
                 "set": {     --组集id
                     "1": {
                         "id": 1     --组集id
-                        "setFinishRewardId": 1     --阶段完成奖励id
+                        "finishRewardId": 1     --组集完成奖励id
                         "superTradeIntervalCount": -1,     --超级订单出现间隔订单组数, -1 代表不出现超级订单组
                         "superTradeDuration": 600,     --超级订单持续时间
                         "superTradeMultiple": 1,     --超级订单倍数
