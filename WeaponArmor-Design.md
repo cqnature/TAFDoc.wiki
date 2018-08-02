@@ -50,101 +50,31 @@ TAF武器防具系统设计
         },
         ...
     },
-    "growthConfig": {
-        "optionalCount": 10,                    --材料最大选中个数
-        "maxGrade": 6,                          --最大星级
-        "gradeConfig": {
-            "1": {                              --星级
-                "maxLevel": 20,                 --最大等级
-            },
-            ...
-        },
-        "upgradeGradeConfig": {
-            "1": {
-                "grade": 1,                   --升星前的星级
-                "costId": 22101               --升星需要的花费id
-            },
-            ...
-        },
-        "upgradeLevelConfig": {
-            "1": {
-                "grade": 1,                   --星级
-                "levels": {
-                    "1": {
-                        "costId": 20001       --等级升级的花费id
-                    },
-                    ...
-                }
-            },
-            ...
-        },
-        "consumeWeaponConfig": {
-            "1": {
-                "grade": 1,                    --养成的武器星级
-                "costId": "21001"              --消耗武器需要的花费id
-            },
-            ... 
-        },
-        "consumeFoodConfig": {
-            "1": {
-                "grade": 1,                    --养成的武器星级
-                "foods": {
-                    "1": {
-                        "costId": "22001"      --消耗food需要的花费id
-                    }
-                }
-            },
-            ... 
-        },
-        "upgradeExpConfig": {
-            "1": {
-                "grade": 1,                    --武器星级
-                "levels": {
-                    "1": {                     --等级
-                        "exp": 420,            --经验值
-                    },
-                    ...
-                }
-            },
-            ...
-        },
-        "provideExpConfig": {
-            "1": {
-                "grade": 1,                    --武器星级
-                "levels": {
-                    "1": {                     --等级
-                        "exp": 420,            --经验值
-                    },
-                    ...
-                }
-            },
-            ...
-        },
-        "attributeConfig": {
-            "1" : {                            --武器id
-                "configId": 1,                 --武器id
-                "grades": {
-                    "1": {
-                        "grade": 1,            --武器星级
-                        "levels": {            --星级中的等级
-                            "1": {             --等级
-                                "damage": {         --攻击力
-                                    "valueType": "multiply",    --加成方式 multiply/add
-                                    "value": 0.3                --加成值
-                                },
-                                "health": {         --血量
-                                    "valueType": "multiply",    --加成方式 multiply/add
-                                    "value": 0.3                --加成值
-                                }
+    "attributeConfig": {
+        "1" : {                            --武器id
+            "configId": 1,                 --武器id
+            "grades": {
+                "1": {
+                    "grade": 1,            --武器星级
+                    "skillCount": 1,       --战中技能使用个数
+                    "levels": {            --星级中的等级
+                        "1": {             --等级
+                            "damage": {         --攻击力
+                                "valueType": "multiply",    --加成方式 multiply/add
+                                "value": 0.3                --加成值
                             },
-                            ...
-                        }
-                    },
-                    ...
-                }
-            },
-            ...
-        }
+                            "health": {         --血量
+                                "valueType": "multiply",    --加成方式 multiply/add
+                                "value": 0.3                --加成值
+                            }
+                        },
+                        ...
+                    }
+                },
+                ...
+            }
+        },
+        ...
     }
 }
 ```
@@ -193,7 +123,40 @@ TAF武器防具系统设计
         },
         ...
     },
-    "growthConfig": {
+    "attributeConfig": {
+        "1" : {                            --防具id
+            "configId": 1,                 --防具id
+            "grades": {
+                "1": {
+                    "grade": 1,            --防具星级
+                    "skillCount": 1,       --战中技能使用个数
+                    "levels": {            --星级中的等级
+                        "1": {             --等级
+                            "damage": {         --攻击力
+                                "valueType": "multiply",    --加成方式 multiply/add
+                                "value": 0.3                --加成值
+                            },
+                            "health": {         --血量
+                                "valueType": "multiply",    --加成方式 multiply/add
+                                "value": 0.3                --加成值
+                            }
+                        },
+                        ...
+                    }
+                },
+                ...
+            }
+        },
+        ...
+    }
+}
+```
+
+### 1.5 装备养成配置
+
+```
+{
+    "config": {
         "optionalCount": 10,                    --材料最大选中个数
         "maxGrade": 6,                          --最大星级
         "gradeConfig": {
@@ -205,7 +168,7 @@ TAF武器防具系统设计
         "upgradeGradeConfig": {
             "1": {
                 "grade": 1,                   --升星前的星级
-                "costId": 22101               --升星需要的花费id
+                "costId": 22101               --升星需要的花费id(包含金币和升星材料)
             },
             ...
         },
@@ -221,27 +184,16 @@ TAF武器防具系统设计
             },
             ...
         },
-        "consumeWeaponConfig": {
+        "consumeEquipConfig": {
             "1": {
-                "grade": 1,                    --养成的防具星级
-                "costId": "21001"              --消耗武器需要的花费id
-            },
-            ... 
-        },
-        "consumeFoodConfig": {
-            "1": {
-                "grade": 1,                    --养成的防具星级
-                "foods": {
-                    "1": {
-                        "costId": "22001"      --消耗food需要的花费id
-                    }
-                }
+                "grade": 1,                    --养成的装备的星级
+                "costId": "21001"              --消耗装备需要的花费id
             },
             ... 
         },
         "upgradeExpConfig": {
             "1": {
-                "grade": 1,                    --防具星级
+                "grade": 1,                    --装备星级
                 "levels": {
                     "1": {                     --等级
                         "exp": 420,            --经验值
@@ -253,35 +205,10 @@ TAF武器防具系统设计
         },
         "provideExpConfig": {
             "1": {
-                "grade": 1,                    --防具星级
+                "grade": 1,                    --装备星级
                 "levels": {
                     "1": {                     --等级
                         "exp": 420,            --经验值
-                    },
-                    ...
-                }
-            },
-            ...
-        },
-        "attributeConfig": {
-            "1" : {                            --防具id
-                "configId": 1,                 --防具id
-                "grades": {
-                    "1": {
-                        "grade": 1,            --防具星级
-                        "levels": {            --星级中的等级
-                            "1": {             --等级
-                                "damage": {         --攻击力
-                                    "valueType": "multiply",    --加成方式 multiply/add
-                                    "value": 0.3                --加成值
-                                },
-                                "health": {         --血量
-                                    "valueType": "multiply",    --加成方式 multiply/add
-                                    "value": 0.3                --加成值
-                                }
-                            },
-                            ...
-                        }
                     },
                     ...
                 }
