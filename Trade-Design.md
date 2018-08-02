@@ -20,6 +20,7 @@ TAF订单系统设计
         "currentGroupId": 1,     --当前订单组id
         "currentGroupFinishCount": 0,     --当前订单组完成次数
         "refreshSetTime": 0     --组集刷新时间, 0代表不需要刷新
+        "refreshSetCount": 0     --组集刷新次数
         "tradeGroup": {     --订单组全部订单，填充到订单槽后立即删除
             "1": {     --订单id
                 "id": 1，
@@ -45,7 +46,10 @@ TAF订单系统设计
     "config": {
         "common": {     --通用配置
             "unitGroupTradeCount": 8,     --单个订单组订单数
-            "setFinishCd": 600     --组集完成冷却时间
+            "setFinishCd": {     --组集完成冷却时间,刷新组集次数 -> 刷新秒数  取大于当前次数的冷却时间，例如 刷新1次取的是100，3次以后都是600
+                "0": 100,
+                "3": 600
+            },
             "unitTradeRewardId": {     --单个订单object对应单位奖励Id  objectKey -> rewardId
                 "ore1": 1,
                 "complex1": 2,
