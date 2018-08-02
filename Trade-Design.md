@@ -55,7 +55,8 @@ TAF订单系统设计
             "groupType": {     --订单组类型
                 "1": {     --订单组类型id
                     "id": 1,
-                    "complexLevel": [0],     --订单组要求合成物类型, 0代表为纯矿石,对应到合成物等级
+                    "baseComplexLevel": 0,     --订单组基础合成物类型, 0代表为纯矿石,对应合成物等级
+                    "requireComplexLevel": 1,     --订单组要求合成物类型, 0代表为纯矿石,对应合成物等级
                     "randSupplyCount": 2,     --随机填充次数
                 },
                 ...
