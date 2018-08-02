@@ -44,7 +44,6 @@ TAF订单系统设计
     },
     "config": {
         "common": {     --通用配置
-            "unitSetGroupCount": 10,     --单个阶段订单组数
             "unitGroupTradeCount": 8,     --单个订单组订单数
             "setFinishCd": 600     --组集完成冷却时间
             "unitTradeRewardId": {     --单个订单object对应单位奖励Id  objectKey -> rewardId
