@@ -10,7 +10,8 @@ TAF订单系统设计
         "main": {
             "1": {
                 "id": 1,
-                "tradeConfigId": 0
+                "tradeConfigId": 0,
+                "list": []
             },
             ...
         },
