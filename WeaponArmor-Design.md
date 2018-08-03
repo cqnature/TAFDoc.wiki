@@ -46,7 +46,9 @@ TAF武器防具系统设计
         "1": {
             "id": 1,                            --武器id
             "defaultGrade": 1,                  --武器默认星级
-            "skillId": 2001                     --技能id，可选项
+            "skillId": 2001,                    --技能id，可选项
+            "health": "multiple",
+            "damage": "multiple"
         },
         ...
     },
@@ -70,13 +72,13 @@ TAF武器防具系统设计
                 "grade": 1,            --武器星级
                 "levels": {            --星级中的等级
                     "1": {             --等级
-                        "damage": {         --攻击力
-                            "valueType": "multiply",    --加成方式 multiply/add
-                            "value": 0.3                --加成值
+                        "add": {         --加成方式 multiply/add
+                            "health": 0.3,    --血量
+                            "damage": 0.3     --攻击力
                         },
-                        "health": {         --血量
-                            "valueType": "multiply",    --加成方式 multiply/add
-                            "value": 0.3                --加成值
+                        "multiply": {         --加成方式 multiply/add
+                            "health": 0.3,    --血量
+                            "damage": 0.3     --加成值
                         }
                     },
                     ...
@@ -148,7 +150,9 @@ TAF武器防具系统设计
         "1": {
             "id": 1,                            --防具id
             "defaultGrade": 1,                  --防具默认星级
-            "skillId": 2001                     --技能id，可选项
+            "skillId": 2001,                    --技能id，可选项
+            "health": "multiple",
+            "damage": "multiple"
         },
         ...
     },
@@ -172,13 +176,13 @@ TAF武器防具系统设计
                 "grade": 1,            --防具星级
                 "levels": {            --星级中的等级
                     "1": {             --等级
-                        "damage": {         --攻击力
-                            "valueType": "multiply",    --加成方式 multiply/add
-                            "value": 0.3                --加成值
+                        "add": {         --加成方式 multiply/add
+                            "health": 0.3,    --血量
+                            "damage": 0.3     --攻击力
                         },
-                        "health": {         --血量
-                            "valueType": "multiply",    --加成方式 multiply/add
-                            "value": 0.3                --加成值
+                        "multiply": {         --加成方式 multiply/add
+                            "health": 0.3,    --血量
+                            "damage": 0.3     --加成值
                         }
                     },
                     ...
