@@ -61,8 +61,8 @@ redis数据
         },
         "refreshTime": 0,
         "refreshCount": 0,
-        "refreshGroupId": 1,
-        "refreshSiftPoolLevel": 1
+        "groupId": 1,
+        "setId": 1
     },
     "intervalTime": 10800,
     "refreshCostId": 401,
