@@ -23,6 +23,7 @@ TAF订单系统设计
     },
     "refreshTime": 0,
     "refreshCount": 0,
+    "refreshGroupId": 1,
     "refreshSiftPoolLevel": 1
 }
 ```
@@ -44,7 +45,7 @@ redis数据
 ```
 
 ### 1.2 订单配置
-`orderSection.json`
+`westShop.json`
 
 ```
 {
@@ -60,6 +61,7 @@ redis数据
         },
         "refreshTime": 0,
         "refreshCount": 0,
+        "refreshGroupId": 1,
         "refreshSiftPoolLevel": 1
     },
     "intervalTime": 10800,
