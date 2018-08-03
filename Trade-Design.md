@@ -64,6 +64,12 @@ TAF订单系统设计
                     "randSupplyCount": 2,     --随机填充次数
                 },
                 ...
+            },
+            "mantoOreProduct": {     --矿层id对应生产矿石id  mantoId -> oreId
+                "1": 1,
+                "2": 1,
+                "3": 2,
+                ...
             }
         },
         "section": {     --阶段配置
