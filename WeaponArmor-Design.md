@@ -50,6 +50,9 @@ TAF武器防具系统设计
         },
         ...
     },
+    "bornGradeAttributeConfig": {
+        
+    },
     "baseAttributeConfig": {
         "grades": {
             "1": {
@@ -71,9 +74,9 @@ TAF武器防具系统设计
             ...
         }
     },
-    "attributeConfig": {
+    "gradeAttributeConfig": {
         "1" : {                            --武器id
-            "configId": 1,                 --武器id
+            "id": 1,                 --武器id
             "grades": {
                 "1": {
                     "grade": 1,            --武器星级
@@ -83,6 +86,13 @@ TAF武器防具系统设计
             }
         },
         ...
+    },
+    "weaponAttributeConfig": {
+        "1": {
+            "id": 1,
+            "health": 2,
+            "damage": 3
+        }
     }
 }
 ```
@@ -152,7 +162,7 @@ TAF武器防具系统设计
             ...
         }
     },
-    "attributeConfig": {
+    "gradeAttributeConfig": {
         "1" : {                            --防具id
             "configId": 1,                 --防具id
             "grades": {
@@ -164,6 +174,13 @@ TAF武器防具系统设计
             }
         },
         ...
+    },
+    "weaponAttributeConfig": {
+        "1": {
+            "id": 1,
+            "health": 2,
+            "damage": 3
+        }
     }
 }
 ```
