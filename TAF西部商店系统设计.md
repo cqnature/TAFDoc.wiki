@@ -23,8 +23,8 @@ TAF西部商店系统设计
     },
     "refreshTime": 0,
     "refreshCount": 0,
-    "refreshGroupId": 1,
-    "refreshSiftPoolLevel": 1
+    "groupId": 1,
+    "setId": 1
 }
 ```
 
