@@ -56,7 +56,7 @@ TAF武器防具系统设计
             "grades": {
                 "1": {
                     "grade": 1,            --武器星级
-                    "skillCount": 1,       --战中技能使用个数
+                    "skillLevel": 1,       --战中技能等级
                     "levels": {            --星级中的等级
                         "1": {             --等级
                             "damage": {         --攻击力
