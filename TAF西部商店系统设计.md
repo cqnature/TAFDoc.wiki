@@ -91,12 +91,12 @@ redis数据
                     "id": 1,
                     "objects": {
                         "1": {
-                            "id": 1,
+                            "slotId": 1,
                             "rewardId": 600001,
                             "costId": 6000001
                         },
-                        "101": {
-                            "id": 101,
+                        "2": {
+                            "slotId": 2,
                             "rewardId": 600004,
                             "costId": 6000004,
                             "limit": 5
