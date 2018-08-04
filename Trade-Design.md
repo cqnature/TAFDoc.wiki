@@ -19,9 +19,9 @@ TAF订单系统设计
         "currentSectionId": 1,     --当前阶段id
         "currentSetId": 1,     --当前组集id
         "currentGroupId": 1,     --当前订单组id
-        "currentGroupFinishCount": 0,     --当前订单组完成次数
+        "currentGroupFinishCount": 0,     --当前订单组完成次数，随组集刷新一起刷新为0
         "refreshSetTime": 0     --组集刷新时间, 0代表不需要刷新
-        "refreshSetCount": 0     --组集刷新次数
+        "refreshSetCount": 0     --组集刷新次数，不刷新，永久累计
         "tradeGroup": {     --订单组全部订单，填充到订单槽后立即删除
             "1": {     --订单id
                 "id": 1，
