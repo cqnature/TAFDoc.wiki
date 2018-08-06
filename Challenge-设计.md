@@ -50,6 +50,8 @@ type = {
 	equipmentGradeMaxLevel = 指定装备星级满级
         foremanGradeMaxLevelCount = 牛仔指定星级满级累计
         foremanGradeAndLevelCount = 指定牛仔X个X星X级
+        passChapterAndStage = 通过某章某关
+
 }
 ```
 
