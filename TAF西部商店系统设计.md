@@ -36,6 +36,7 @@ redis数据
         "1": {
             "objects": {
                 "1" {
+                    "id": 1,         --商品id
                     "buyCount": 3
                 }
             }
@@ -82,6 +83,20 @@ redis数据
         },
         ...
     },
+    "objectPool": {
+        "1": {
+            "id": 1,            --商品id
+            "rewardId": 600001,
+            "costId": 6000001
+        },
+        "2": {
+            "id": 2,
+            "rewardId": 600004,
+            "costId": 6000004,
+            "limit": 5
+        },
+        ...
+    },
     "siftPool": {
         "1": {                  --商品组集合id
             "id": 1,            --商品组集合id
@@ -92,14 +107,11 @@ redis数据
                     "objects": {
                         "1": {
                             "slotId": 1,
-                            "rewardId": 600001,
-                            "costId": 6000001
+                            "objectId": 1
                         },
                         "2": {
                             "slotId": 2,
-                            "rewardId": 600004,
-                            "costId": 6000004,
-                            "limit": 5
+                            "objectId": 2
                         },
                         ...
                     }
