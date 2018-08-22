@@ -94,10 +94,29 @@ raid.end
 {
     "userId": 1, -- 用户id
     "raidId": 1, --副本id
+    "stageId": 1, --关卡id
     "fightResult": 1/0 -- 结果 1 胜利， 0 失败
 }
 ```
 #### 2.1.3 输出参数
+```
+{
+	"changeObject":{
+	}
+}
+```
+
+#### 2.2.1 接口名称
+raid.buyRefresh
+
+#### 2.2.2 输入参数
+```
+{
+    "userId": 1, -- 用户id
+    "raidId": 1, --副本id
+}
+```
+#### 2.2.3 输出参数
 ```
 {
 	"changeObject":{
