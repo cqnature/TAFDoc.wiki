@@ -8,6 +8,7 @@
 {
     "main": { -- 主用户数据
         "1": { --副本id
+        		   "id": 1,
                 "count": 2, --剩余次数
                 "refreshCount": 0 -- 已购买刷新次数
         }
@@ -33,6 +34,7 @@
     "initData": {
         "main": {
             "1": { -- 副本内容
+                "id": 1,
                 "count": 2, --剩余次数
                 "refreshCount": 0 -- 已购买刷新次数
             }
