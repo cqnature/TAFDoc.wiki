@@ -99,6 +99,6 @@ TAF礼包系统设计
 #### 2.1.3 输出参数
 ```
 {
-    "result": false/true   --是否可以购买
+    "canBuy": false/true   --是否可以购买
 }
 ```
