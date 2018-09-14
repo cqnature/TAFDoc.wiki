@@ -10,12 +10,12 @@ TAF矿层广告系统设计
 ### 1.1 矿层广告用户数据
 ```
 {
-    "speedIdle": {
+    "speedIdleAd": {
         "cooldown": 15003244523，
         "startTime": 15003242523,
         "endTime": 15003244523
     },
-    "upgradeCowboy": {
+    "upgradeCowboyAd": {
         "1" : {
             "cooldown": 15003244523
         },
@@ -42,12 +42,12 @@ TAF矿层广告系统设计
     "config": {
         "adRewards": {},
         "spinMantoReward": {},
-        "speedIdle": {
+        "speedIdleAd": {
             "cooldown": 28800,
             "effectTime": 60,
             "speed": 5
         },
-        "upgradeCowboy": {
+        "upgradeCowboyAd": {
             "1": {
                 "defaultGrade": 1,
                 "upgradeGrade": 2,
