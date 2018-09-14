@@ -1,5 +1,6 @@
 TAF矿层广告系统设计
 ===
+@(仕事中)[马克飞象, 设计, 广告, 矿层广告]
 
 [TOC]
 
@@ -8,6 +9,17 @@ TAF矿层广告系统设计
 ### 1.1 矿层广告用户数据
 ```
 {
+    "speedIdle": {
+        "cooldown": 15003244523，
+        "startTime": 15003242523,
+        "endTime": 15003244523
+    },
+    "upgradeCowboy": {
+        "1" : {
+            "cooldown": 15003244523
+        },
+        ...
+    }
 }
 ```
 
@@ -27,25 +39,21 @@ TAF矿层广告系统设计
 ```
 {
     "config": {
-        "spinMantoReward": {
-            "pools": {      --抽取奖励池
-                "1": {      --用户等级
-                    "level":  1,
-                    "config": {
-                        "1": {      --奖励id
-                            "rewardId": 1,
-                            "weight": 10      --抽取权重
-                        },
-                        ...
-                    }
-                },
-                ...
-            },
-            "triggerLimit": 5,   --矿层广告触发次数上限
-            "disappearTime": 600,   --矿层广告出现后消失时间
-            "appearIntervalTime": 600,   --矿层广告触发间隔时间
+        "adRewards": {},
+        "spinMantoReward": {},
+        "speedIdle": {
+            "cooldown": 28800,
+            "effectTime": 60,
+            "speed": 5
         },
-        ...
+        "upgradeCowboy": {
+            "1": {
+                "defaultGrade": 1,
+                "upgradeGrade": 2,
+                "upgradeLevel": 1,
+                "cooldown": 28800
+            }
+        }
     }
 }
 ```
